@@ -1,0 +1,918 @@
+game_id,date,home,away,is_neutral,home_score,away_score,tempo,spread,total,home_win_prob,away_win_prob,em_weight
+NA,2025-11-15,Chicago St.,Illinois Chicago,0,66.8,80.7,72.7,-13.9,147.5,0.103,0.897,1
+NA,2025-11-11,Army,Duke,0,70,83.2,70.7,-13.2,153.2,0.115,0.885,NA
+NA,2025-11-15,Coppin St.,South Alabama,0,61.4,73.8,69.7,-12.4,135.2,0.13,0.87,0.994
+NA,2025-11-15,Drexel,Syracuse,0,70.7,82.5,70.7,-11.8,153.2,0.142,0.858,0.956
+NA,2025-11-08,New Haven,Penn St.,0,63.3,72.9,70.1,-9.6,136.2,0.191,0.809,NA
+NA,2025-11-15,Air Force,Miami OH,0,68.6,76.3,70.7,-7.7,144.9,0.242,0.758,0.837
+NA,2025-11-14,Arizona St.,Gonzaga,0,82.1,89.1,73,-7,171.2,0.262,0.738,0.567
+NA,2025-11-14,Coppin St.,Central Michigan,0,62.5,68.4,70.7,-5.9,130.9,0.296,0.704,0.447
+NA,2025-11-16,Central Arkansas,Samford,0,68.5,74.4,70.8,-5.9,142.9,0.296,0.704,0.642
+NA,2025-11-16,Loyola Chicago,Colorado St.,0,74.7,80.5,69.4,-5.8,155.2,0.299,0.701,0.691
+NA,2025-11-15,Oral Roberts,Belmont,0,75.2,80.4,73.8,-5.2,155.6,0.318,0.682,0.731
+NA,2025-11-14,Washington St.,Washington,0,77.5,81.7,72.2,-4.2,159.2,0.351,0.649,0.48
+NA,2025-11-11,Morgan St.,UMBC,0,67.3,71.3,73.8,-4,138.6,0.358,0.642,NA
+NA,2025-11-12,Texas Southern,Samford,0,68,72,72,-4,140,0.358,0.642,0
+NA,2025-11-08,Florida A&M,Kennesaw St.,0,70.2,74.1,74.4,-3.9,144.3,0.361,0.639,NA
+NA,2025-11-11,Quinnipiac,Yale,0,75.5,79.3,73.6,-3.8,154.8,0.365,0.635,NA
+NA,2025-11-11,Sacramento St.,UC Santa Barbara,0,69.8,73.6,70.2,-3.8,143.4,0.365,0.635,NA
+NA,2025-11-12,Oral Roberts,Tulsa,0,72.6,76.3,72,-3.7,148.9,0.368,0.632,0.4
+NA,2025-11-15,La Salle,Penn St.,0,72.5,76.2,69.8,-3.7,148.7,0.368,0.632,0.601
+NA,2025-11-16,Marist,Harvard,0,66.9,70.6,68.8,-3.7,137.5,0.368,0.632,0
+NA,2025-11-11,Louisiana,Tulane,0,70.1,73.7,69.4,-3.6,143.8,0.372,0.628,NA
+NA,2025-11-12,Seattle,Eastern Washington,0,72.5,75.9,72.6,-3.4,148.4,0.379,0.621,0
+NA,2025-11-10,SIUE,Indiana St.,0,71.1,74.4,72.9,-3.3,145.5,0.382,0.618,NA
+NA,2025-11-14,DePaul,Northwestern,0,75.8,79.1,70.4,-3.3,154.9,0.382,0.618,0.227
+NA,2025-11-09,Brown,Vermont,0,66.5,69.7,69.4,-3.2,136.2,0.386,0.614,NA
+NA,2025-11-14,TCU,Michigan,0,82.1,85.3,72.8,-3.2,167.4,0.386,0.614,0.353
+NA,2025-11-15,NJIT,Fairleigh Dickinson,0,63.4,66.3,72.1,-2.9,129.7,0.396,0.604,0
+NA,2025-11-07,Stephen F. Austin,Arkansas St.,0,71.3,74.1,72.7,-2.8,145.4,0.4,0.6,NA
+NA,2025-11-05,UC Davis,North Dakota St.,0,67.9,70.6,70.9,-2.7,138.5,0.403,0.597,NA
+NA,2025-11-16,Maine,Quinnipiac,0,66.3,69,71.3,-2.7,135.3,0.403,0.597,0
+NA,2025-11-11,Wright St.,Toledo,0,71,73.6,71.1,-2.6,144.6,0.407,0.593,NA
+NA,2025-11-17,Louisiana Monroe,Lamar,0,67.5,70.1,70.4,-2.6,137.6,0.407,0.593,0.561
+NA,2025-11-15,Georgetown,Clemson,0,79,81.5,69.4,-2.5,160.5,0.41,0.59,0.406
+NA,2025-11-07,UC Irvine,Cal Baptist,0,72.6,74.8,71.8,-2.2,147.4,0.421,0.579,NA
+NA,2025-11-12,Utah Tech,Manhattan,0,69.7,71.8,72.2,-2.1,141.5,0.424,0.576,0
+NA,2025-11-15,Cleveland St.,Kent St.,0,75.2,77.3,72.3,-2.1,152.5,0.424,0.576,0.382
+NA,2025-11-16,Long Beach St.,Illinois St.,0,69.1,71.2,69.2,-2.1,140.3,0.424,0.576,0.244
+NA,2025-11-07,New Haven,Columbia,0,66.3,68.3,72.3,-2,134.6,0.428,0.572,NA
+NA,2025-11-09,Illinois St.,Cornell,0,74.8,76.8,72.4,-2,151.6,0.428,0.572,NA
+NA,2025-11-08,Southern Utah,UT Rio Grande Valley,0,71.1,73,73.4,-1.9,144.1,0.431,0.569,NA
+NA,2025-11-08,NJIT,Fairfield,0,65.1,67,71.4,-1.9,132.1,0.431,0.569,NA
+NA,2025-11-14,UC Davis,Sacramento St.,0,68.3,70,71.2,-1.7,138.3,0.439,0.561,0
+NA,2025-11-17,Tennessee Tech,West Georgia,0,66.4,68,71.5,-1.6,134.4,0.442,0.558,0
+NA,2025-11-15,Southeast Missouri,St. Thomas,0,71.1,72.6,71.8,-1.5,143.7,0.446,0.554,0
+NA,2025-11-08,UCF,Vanderbilt,0,85.8,87.2,73.6,-1.4,173,0.449,0.551,NA
+NA,2025-11-11,Cincinnati,Dayton,0,79.4,80.8,70.6,-1.4,160.2,0.449,0.551,NA
+NA,2025-11-15,Army,Harvard,0,68.5,69.7,70.7,-1.2,138.2,0.457,0.543,0.39
+NA,2025-11-11,Coastal Carolina,Winthrop,0,72.7,73.8,72.6,-1.1,146.5,0.46,0.54,NA
+NA,2025-11-08,Presbyterian,East Tennessee St.,0,67.3,68.3,69.1,-1,135.6,0.464,0.536,NA
+NA,2025-11-04,East Carolina,Georgia Southern,0,71.3,72.2,72.1,-0.9,143.5,0.467,0.533,NA
+NA,2025-11-09,Marquette,Indiana,0,83.3,84.2,72.1,-0.9,167.5,0.467,0.533,NA
+NA,2025-11-12,Longwood,James Madison,0,71.6,72.5,71,-0.9,144.1,0.467,0.533,0
+NA,2025-11-07,Brown,Siena,0,71.1,71.9,71.2,-0.8,143,0.471,0.529,NA
+NA,2025-11-14,UAB,High Point,0,79.6,80.4,72.8,-0.8,160,0.471,0.529,0
+NA,2025-11-10,Iowa St.,Mississippi St.,0,85.8,86.5,72,-0.7,172.3,0.475,0.525,NA
+NA,2025-11-08,Norfolk St.,William & Mary,0,72.2,72.7,73.3,-0.5,144.9,0.482,0.518,NA
+NA,2025-11-11,UTEP,Loyola Marymount,0,73,73.5,71.5,-0.5,146.5,0.482,0.518,NA
+NA,2025-11-11,Florida Gulf Coast,Georgia Southern,0,72.6,72.9,73,-0.3,145.5,0.489,0.511,NA
+NA,2025-11-11,Kansas City,Iona,0,71.8,72.1,74.2,-0.3,143.9,0.489,0.511,NA
+NA,2025-11-12,Evansville,Middle Tennessee,0,70.5,70.8,71.3,-0.3,141.3,0.489,0.511,0
+NA,2025-11-15,Florida Gulf Coast,Chattanooga,0,71.8,72.1,70.2,-0.3,143.9,0.489,0.511,0
+NA,2025-11-07,Navy,Yale,0,75,75.2,71.5,-0.2,150.2,0.493,0.507,NA
+NA,2025-11-08,UNLV,Chattanooga,0,76.5,76.7,72.4,-0.2,153.2,0.493,0.507,NA
+NA,2025-11-11,Duquesne,Queens,0,74.3,74.5,71.6,-0.2,148.8,0.493,0.507,NA
+NA,2025-11-17,Siena,Colgate,0,70.7,70.9,69.5,-0.2,141.6,0.493,0.507,0
+NA,2025-11-12,Fresno St.,UC San Diego,0,74.2,74.3,72.4,-0.1,148.5,0.496,0.504,0
+NA,2025-11-15,Mercyhurst,Morgan St.,0,64,64.1,71.2,-0.1,128.1,0.496,0.504,0
+NA,2025-11-15,Pepperdine,Northern Colorado,0,72.1,72.2,71.8,-0.1,144.3,0.496,0.504,0
+NA,2025-11-07,Eastern Illinois,Nicholls,0,67,67,71.2,0,134,0.5,0.5,NA
+NA,2025-11-09,Oklahoma St.,Texas A&M,0,87.1,87.1,75.8,0,174.2,0.5,0.5,NA
+NA,2025-11-09,Appalachian St.,North Carolina Central,0,66,65.9,69.4,0.1,131.9,0.504,0.496,NA
+NA,2025-11-11,Missouri St.,Arkansas St.,0,72,71.9,71.2,0.1,143.9,0.504,0.496,NA
+NA,2025-11-14,UCLA,Arizona,0,85.9,85.6,71,0.3,171.5,0.511,0.489,0
+NA,2025-11-15,UC Irvine,Weber St.,0,72.6,72.1,71.8,0.5,144.7,0.518,0.482,0.15
+NA,2025-11-07,George Mason,Winthrop,0,76.2,75.6,71.7,0.6,151.8,0.522,0.478,NA
+NA,2025-11-10,Xavier,Santa Clara,0,80.1,79.5,72.8,0.6,159.6,0.522,0.478,NA
+NA,2025-11-12,Marshall,Elon,0,72.5,71.8,71.8,0.7,144.3,0.525,0.475,0
+NA,2025-11-05,Loyola Marymount,Eastern Washington,0,74.2,73.4,72.2,0.8,147.6,0.529,0.471,NA
+NA,2025-11-08,Michigan St.,Arkansas,0,84.9,84.1,71.8,0.8,169,0.529,0.471,NA
+NA,2025-11-07,Saint Mary's,Chattanooga,0,77.4,76.5,69.5,0.9,153.9,0.533,0.467,NA
+NA,2025-11-08,Wofford,Milwaukee,0,72.1,71.2,72.5,0.9,143.3,0.533,0.467,NA
+NA,2025-11-12,San Diego,Idaho,0,72.8,71.9,71.8,0.9,144.7,0.533,0.467,0
+NA,2025-11-07,Mount St. Mary's,Bucknell,0,68.9,67.9,71.7,1,136.8,0.536,0.464,NA
+NA,2025-11-08,St. John's,Alabama,0,92.9,91.9,76.4,1,184.8,0.536,0.464,NA
+NA,2025-11-09,Mercer,Lipscomb,0,72.3,71.3,73,1,143.6,0.536,0.464,NA
+NA,2025-11-14,Eastern Michigan,IU Indy,0,71.9,70.9,74.2,1,142.8,0.536,0.464,0.027
+NA,2025-11-08,Seattle,Cal Poly,0,75.6,74.5,74.9,1.1,150.1,0.54,0.46,NA
+NA,2025-11-08,Binghamton,Niagara,0,63.8,62.7,69.5,1.1,126.5,0.54,0.46,NA
+NA,2025-11-08,New Mexico,UT Arlington,0,75.3,74.2,72.4,1.1,149.5,0.54,0.46,NA
+NA,2025-11-12,Texas St.,UTSA,0,71.4,70.3,71.8,1.1,141.7,0.54,0.46,0
+NA,2025-11-15,Northeastern,Vermont,0,70,68.9,68.8,1.1,138.9,0.54,0.46,0
+NA,2025-11-15,Fresno St.,Utah Valley,0,75.5,74.4,72.8,1.1,149.9,0.54,0.46,0.056
+NA,2025-11-15,New Haven,Delaware St.,0,61.2,60,69.3,1.2,121.2,0.543,0.457,0
+NA,2025-11-07,Duquesne,Sacred Heart,0,74.4,73.1,72.4,1.3,147.5,0.547,0.453,NA
+NA,2025-11-08,Air Force,Austin Peay,0,67.4,66.1,70,1.3,133.5,0.547,0.453,NA
+NA,2025-11-14,Texas A&M,UCF,0,84.6,83.3,73.5,1.3,167.9,0.547,0.453,0
+NA,2025-11-15,Nebraska,Oklahoma,0,83,81.7,71.5,1.3,164.7,0.547,0.453,0
+NA,2025-11-08,Nevada,Pacific,0,75.3,73.9,70.2,1.4,149.2,0.551,0.449,NA
+NA,2025-11-08,Saint Peter's,Fairleigh Dickinson,0,66.6,65.2,71.3,1.4,131.8,0.551,0.449,NA
+NA,2025-11-11,DePaul,Buffalo,0,74.1,72.7,71.6,1.4,146.8,0.551,0.449,NA
+NA,2025-11-14,Colorado,Providence,0,81.5,80.1,72.2,1.4,161.6,0.551,0.449,0
+NA,2025-11-07,Kent St.,Cornell,0,76.7,75.2,73.5,1.5,151.9,0.554,0.446,NA
+NA,2025-11-08,UNC Greensboro,Elon,0,69.4,67.9,70.1,1.5,137.3,0.554,0.446,NA
+NA,2025-11-10,Washington St.,St. Thomas,0,74.3,72.8,72.2,1.5,147.1,0.554,0.446,NA
+NA,2025-11-16,Kennesaw St.,South Florida,0,81.4,79.9,74.8,1.5,161.3,0.554,0.446,0.069
+NA,2025-11-07,Davidson,Washington St.,0,75.3,73.7,72.4,1.6,149,0.558,0.442,NA
+NA,2025-11-15,UC Riverside,North Dakota,0,68.6,67,70.9,1.6,135.6,0.558,0.442,0
+NA,2025-11-17,North Dakota St.,Southern Illinois,0,74.9,73.3,71.4,1.6,148.2,0.558,0.442,0.031
+NA,2025-11-10,Georgia St.,Presbyterian,0,66.9,65.2,70.4,1.7,132.1,0.561,0.439,NA
+NA,2025-11-11,New Mexico,UC Riverside,0,74,72.3,71.8,1.7,146.3,0.561,0.439,NA
+NA,2025-11-14,Hawaii,Manhattan,0,75.7,74,71.6,1.7,149.7,0.561,0.439,0.253
+NA,2025-11-15,Louisiana Tech,Jackson St.,0,70.3,68.6,70.7,1.7,138.9,0.561,0.439,0
+NA,2025-11-11,UNC Asheville,Lipscomb,0,71.3,69.5,71.5,1.8,140.8,0.565,0.435,NA
+NA,2025-11-09,Northern Iowa,South Dakota St.,0,76,74.1,71.3,1.9,150.1,0.569,0.431,NA
+NA,2025-11-07,Rhode Island,Tulsa,0,77.7,75.7,72.8,2,153.4,0.572,0.428,NA
+NA,2025-11-15,UC San Diego,Idaho,0,73.7,71.7,70.2,2,145.4,0.572,0.428,0.088
+NA,2025-11-16,Auburn,Houston,0,83.9,81.9,69,2,165.8,0.572,0.428,0.366
+NA,2025-11-07,Oregon,Rice,0,78.8,76.7,72.2,2.1,155.5,0.576,0.424,NA
+NA,2025-11-12,Western Michigan,Purdue Fort Wayne,0,72.9,70.8,73.9,2.1,143.7,0.576,0.424,0
+NA,2025-11-14,Bucknell,Hofstra,0,70.1,68,69.8,2.1,138.1,0.576,0.424,0
+NA,2025-11-14,Brown,Hampton,0,69.5,67.4,70.7,2.1,136.9,0.576,0.424,0
+NA,2025-11-16,Fairfield,Loyola MD,0,68,65.9,70.4,2.1,133.9,0.576,0.424,0
+NA,2025-11-11,North Alabama,Northwestern St.,0,69.4,67.2,70.4,2.2,136.6,0.579,0.421,NA
+NA,2025-11-08,Massachusetts,Albany,0,72.6,70.3,73.7,2.3,142.9,0.583,0.417,NA
+NA,2025-11-09,Bowling Green,Le Moyne,0,72,69.7,72.2,2.3,141.7,0.583,0.417,NA
+NA,2025-11-07,Southern Indiana,VMI,0,71.1,68.7,73.1,2.4,139.8,0.586,0.414,NA
+NA,2025-11-07,Maryland,Georgetown,0,81.7,79.2,71.7,2.5,160.9,0.59,0.41,NA
+NA,2025-11-11,Gonzaga,Creighton,0,88.8,86.3,72.4,2.5,175.1,0.59,0.41,NA
+NA,2025-11-14,Jacksonville St.,Coastal Carolina,0,70.8,68.3,69.7,2.5,139.1,0.59,0.41,0
+NA,2025-11-10,The Citadel,Charleston Southern,0,66.7,64.1,71.2,2.6,130.8,0.593,0.407,NA
+NA,2025-11-14,Northern Iowa,Furman,0,74.1,71.5,69.6,2.6,145.6,0.593,0.407,0
+NA,2025-11-08,Memphis,San Francisco,0,83.1,80.4,73.2,2.7,163.5,0.597,0.403,NA
+NA,2025-11-11,Saint Francis,Mount St. Mary's,0,67.6,64.9,72,2.7,132.5,0.597,0.403,NA
+NA,2025-11-14,West Georgia,The Citadel,0,66.5,63.8,70.3,2.7,130.3,0.597,0.403,0
+NA,2025-11-07,Georgia Tech,Bryant,0,73.1,70.3,71.2,2.8,143.4,0.6,0.4,NA
+NA,2025-11-08,Stanford,Montana,0,77.3,74.5,72.1,2.8,151.8,0.6,0.4,NA
+NA,2025-11-08,Virginia Tech,Providence,0,84.4,81.6,73.1,2.8,166,0.6,0.4,NA
+NA,2025-11-12,Nevada,Southern Illinois,0,77.9,75.1,71.1,2.8,153,0.6,0.4,0
+NA,2025-11-15,UT Arlington,Missouri St.,0,73,70.2,71.6,2.8,143.2,0.6,0.4,0
+NA,2025-11-15,Queens,Sacred Heart,0,73.6,70.7,72.3,2.9,144.3,0.604,0.396,0
+NA,2025-11-16,Alabama A&M,Lindenwood,0,67.6,64.7,72.2,2.9,132.3,0.604,0.396,0
+NA,2025-11-07,Colgate,Northeastern,0,72.6,69.6,71.4,3,142.2,0.607,0.393,NA
+NA,2025-11-15,New Mexico St.,New Mexico,0,75.8,72.8,70.6,3,148.6,0.607,0.393,0.088
+NA,2025-11-16,Dartmouth,Appalachian St.,0,69.2,66.2,70.1,3,135.4,0.607,0.393,0
+NA,2025-11-07,Liberty,Charleston,0,77.8,74.7,71.7,3.1,152.5,0.611,0.389,NA
+NA,2025-11-11,Richmond,William & Mary,0,77.1,74,72.8,3.1,151.1,0.611,0.389,NA
+NA,2025-11-12,Bryant,Dartmouth,0,70.4,67.3,72.8,3.1,137.7,0.611,0.389,0
+NA,2025-11-10,North Carolina A&T,South Carolina St.,0,68.8,65.6,74,3.2,134.4,0.614,0.386,NA
+NA,2025-11-10,Northwestern,Cleveland St.,0,76.9,73.7,70.4,3.2,150.6,0.614,0.386,NA
+NA,2025-11-04,Wichita St.,UNC Asheville,0,75.9,72.6,72.6,3.3,148.5,0.618,0.382,NA
+NA,2025-11-08,La Salle,Monmouth,0,72,68.7,70.3,3.3,140.7,0.618,0.382,NA
+NA,2025-11-10,Seton Hall,Fairfield,0,73.3,70,70.3,3.3,143.3,0.618,0.382,NA
+NA,2025-11-15,Saint Louis,Grand Canyon,0,84.3,81,73.9,3.3,165.3,0.618,0.382,0
+NA,2025-11-15,North Alabama,East Tennessee St.,0,72.8,69.4,70.7,3.4,142.2,0.621,0.379,0
+NA,2025-11-07,Furman,Troy,0,76.8,73.3,72.2,3.5,150.1,0.625,0.375,NA
+NA,2025-11-11,Illinois,Texas Tech,0,91.8,88.3,72.4,3.5,180.1,0.625,0.375,NA
+NA,2025-11-15,Texas St.,Texas Southern,0,70.2,66.7,70.9,3.5,136.9,0.625,0.375,0.056
+NA,2025-11-08,Bradley,Central Michigan,0,73.1,69.5,70.5,3.6,142.6,0.628,0.372,NA
+NA,2025-11-10,Georgia Tech,Southeastern Louisiana,0,72.8,69.2,70,3.6,142,0.628,0.372,NA
+NA,2025-11-10,Niagara,Delaware St.,0,66.1,62.4,71,3.7,128.5,0.632,0.368,NA
+NA,2025-11-15,Denver,UTSA,0,71.9,68.2,72,3.7,140.1,0.632,0.368,0
+NA,2025-11-15,Loyola MD,Stonehill,0,67.1,63.4,70.7,3.7,130.5,0.632,0.368,0
+NA,2025-11-14,Loyola Marymount,Troy,0,76,72.2,70.2,3.8,148.2,0.635,0.365,0
+NA,2025-11-15,Wyoming,Portland,0,74.7,70.9,72.9,3.8,145.6,0.635,0.365,0.106
+NA,2025-11-16,Valparaiso,Bryant,0,69.5,65.7,71,3.8,135.2,0.635,0.365,0
+NA,2025-11-08,Tarleton St.,Texas A&M Corpus Chris,0,70.1,66.2,70.7,3.9,136.3,0.639,0.361,NA
+NA,2025-11-09,Baylor,Washington,0,86.1,82.2,71.2,3.9,168.3,0.639,0.361,NA
+NA,2025-11-11,Princeton,Bucknell,0,71.2,67.3,70.8,3.9,138.5,0.639,0.361,NA
+NA,2025-11-14,Towson,Norfolk St.,0,71.1,67.2,68.8,3.9,138.3,0.639,0.361,0
+NA,2025-11-05,Rutgers,Rider,0,73.7,69.7,71.1,4,143.4,0.642,0.358,NA
+NA,2025-11-07,N.C. State,UAB,0,85.3,81.3,73.2,4,166.6,0.642,0.358,NA
+NA,2025-11-09,Liberty,Florida Atlantic,0,78.7,74.7,70.3,4,153.4,0.642,0.358,NA
+NA,2025-11-11,Charlotte,Davidson,0,73.9,69.9,69.2,4,143.8,0.642,0.358,NA
+NA,2025-11-11,Harvard,Northeastern,0,72.9,68.9,70.5,4,141.8,0.642,0.358,NA
+NA,2025-11-08,Fresno St.,Long Beach St.,0,72.4,68.3,71.8,4.1,140.7,0.645,0.355,NA
+NA,2025-11-09,Loyola Chicago,North Texas,0,76.8,72.7,69.8,4.1,149.5,0.645,0.355,NA
+NA,2025-11-16,Hampton,Holy Cross,0,70.6,66.5,70.7,4.1,137.1,0.645,0.355,0.237
+NA,2025-11-07,Santa Clara,McNeese,0,80.2,76,72.6,4.2,156.2,0.649,0.351,NA
+NA,2025-11-08,Colorado,Eastern Washington,0,78,73.8,71.8,4.2,151.8,0.649,0.351,NA
+NA,2025-11-09,Campbell,Western Michigan,0,72.7,68.5,72.2,4.2,141.2,0.649,0.351,NA
+NA,2025-11-10,Milwaukee,Little Rock,0,75.9,71.7,73.3,4.2,147.6,0.649,0.351,NA
+NA,2025-11-11,Penn St.,Navy,0,77.5,73.3,71.6,4.2,150.8,0.649,0.351,NA
+NA,2025-11-07,Iona,Hofstra,0,73.4,69.1,71.2,4.3,142.5,0.652,0.348,NA
+NA,2025-11-08,UC Santa Barbara,San Jose St.,0,74.9,70.6,69.3,4.3,145.5,0.652,0.348,NA
+NA,2025-11-10,Kent St.,UNC Wilmington,0,78.8,74.5,71.9,4.3,153.3,0.652,0.348,NA
+NA,2025-11-08,Charleston,Florida Atlantic,0,77.5,73.1,71.2,4.4,150.6,0.655,0.345,NA
+NA,2025-11-11,Saint Mary's,Ohio,0,78.8,74.4,70.2,4.4,153.2,0.655,0.345,NA
+NA,2025-11-15,Seattle,Idaho St.,0,73.2,68.8,69.8,4.4,142,0.655,0.345,0.358
+NA,2025-11-16,Western Kentucky,Tennessee St.,0,76.6,72.2,74.2,4.4,148.8,0.655,0.345,0
+NA,2025-11-04,Nevada,Louisiana Tech,0,75.7,71.2,69.9,4.5,146.9,0.659,0.341,NA
+NA,2025-11-08,George Washington,South Florida,0,84.5,80,74.6,4.5,164.5,0.659,0.341,NA
+NA,2025-11-14,Iona,Fordham,0,73.6,69.1,71.8,4.5,142.7,0.659,0.341,0
+NA,2025-11-15,St. Bonaventure,Youngstown St.,0,76,71.5,69.8,4.5,147.5,0.659,0.341,0
+NA,2025-11-15,Ball St.,Little Rock,0,71.5,67,69.9,4.5,138.5,0.659,0.341,0
+NA,2025-11-15,VMI,Jacksonville,0,71.9,67.3,72.1,4.6,139.2,0.662,0.338,0
+NA,2025-11-07,Louisiana,Southeastern Louisiana,0,70.9,66.2,70.8,4.7,137.1,0.665,0.335,NA
+NA,2025-11-08,Georgia Southern,UNC Asheville,0,75.3,70.6,73.9,4.7,145.9,0.665,0.335,NA
+NA,2025-11-07,Buffalo,Green Bay,0,69.5,64.7,72.1,4.8,134.2,0.669,0.331,NA
+NA,2025-11-07,North Carolina,Kansas,0,89,84.2,73.1,4.8,173.2,0.669,0.331,NA
+NA,2025-11-11,Old Dominion,Norfolk St.,0,73.1,68.3,71.4,4.8,141.4,0.669,0.331,NA
+NA,2025-11-11,Colgate,Drexel,0,71.4,66.6,70.1,4.8,138,0.669,0.331,NA
+NA,2025-11-16,South Dakota,Western Michigan,0,75,70.2,75,4.8,145.2,0.669,0.331,0
+NA,2025-11-17,Le Moyne,Niagara,0,66.6,61.8,68.8,4.8,128.4,0.669,0.331,0
+NA,2025-11-04,San Diego St.,Long Beach St.,0,78.1,73.2,70,4.9,151.3,0.672,0.328,NA
+NA,2025-11-05,Fresno St.,USC Upstate,0,74.7,69.8,75.1,4.9,144.5,0.672,0.328,NA
+NA,2025-11-09,Montana St.,Denver,0,71.4,66.5,71.6,4.9,137.9,0.672,0.328,NA
+NA,2025-11-11,Wyoming,Austin Peay,0,74.1,69.2,71.8,4.9,143.3,0.672,0.328,NA
+NA,2025-11-15,Winthrop,Mercer,0,77.8,72.9,73.7,4.9,150.7,0.672,0.328,0
+NA,2025-11-08,Villanova,Queens,0,79.1,74.1,71.2,5,153.2,0.675,0.325,NA
+NA,2025-11-11,Mississippi,Memphis,0,87,82,72.9,5,169,0.675,0.325,NA
+NA,2025-11-12,East Tennessee St.,Northern Kentucky,0,72.3,67.3,70.6,5,139.6,0.675,0.325,0
+NA,2025-11-15,Bellarmine,Wofford,0,71.1,66.1,70.7,5,137.2,0.675,0.325,0.05
+NA,2025-11-04,Oklahoma St.,Oral Roberts,0,78.7,73.6,73.4,5.1,152.3,0.679,0.321,NA
+NA,2025-11-08,Gonzaga,Oklahoma,0,89.8,84.7,72.9,5.1,174.5,0.679,0.321,NA
+NA,2025-11-09,South Carolina,Southern Miss,0,76.2,71.1,71.3,5.1,147.3,0.679,0.321,NA
+NA,2025-11-11,Temple,La Salle,0,75.4,70.2,70.3,5.2,145.6,0.682,0.318,NA
+NA,2025-11-16,Cleveland St.,Radford,0,74.5,69.3,71.8,5.2,143.8,0.682,0.318,0
+NA,2025-11-14,Fairfield,Stonehill,0,69.9,64.6,71.6,5.3,134.5,0.685,0.315,0
+NA,2025-11-15,SMU,Butler,0,86.5,81.2,73.2,5.3,167.7,0.685,0.315,0
+NA,2025-11-16,Sacramento St.,Presbyterian,0,69.1,63.8,69.2,5.3,132.9,0.685,0.315,0
+NA,2025-11-07,Oregon St.,Illinois Chicago,0,76.8,71.4,71.4,5.4,148.2,0.688,0.312,NA
+NA,2025-11-10,Grand Canyon,Northern Illinois,0,78.2,72.8,73.4,5.4,151,0.688,0.312,NA
+NA,2025-11-11,UNLV,Montana,0,78.1,72.7,71.9,5.4,150.8,0.688,0.312,NA
+NA,2025-11-14,Stephen F. Austin,Abilene Christian,0,74.8,69.4,71.7,5.4,144.2,0.688,0.312,0
+NA,2025-11-15,Santa Clara,Nevada,0,80.5,75.1,70.2,5.4,155.6,0.688,0.312,0
+NA,2025-11-09,Portland,UC Davis,0,73.4,67.9,72.8,5.5,141.3,0.691,0.309,NA
+NA,2025-11-15,Davidson,Bowling Green,0,76.4,70.9,70.3,5.5,147.3,0.691,0.309,0
+NA,2025-11-16,Memphis,UNLV,0,84.6,79.1,73.3,5.5,163.7,0.691,0.309,0.439
+NA,2025-11-07,Southern Illinois,Kansas City,0,73.4,67.8,71.9,5.6,141.2,0.695,0.305,NA
+NA,2025-11-08,Saint Joseph's,Drexel,0,74.3,68.7,70.6,5.6,143,0.695,0.305,NA
+NA,2025-11-11,Louisville,Kentucky,0,94.9,89.3,73.9,5.6,184.2,0.695,0.305,NA
+NA,2025-11-08,Utah,Weber St.,0,77.3,71.5,72.2,5.8,148.8,0.701,0.299,NA
+NA,2025-11-09,Harvard,New Hampshire,0,71,65.2,71.6,5.8,136.2,0.701,0.299,NA
+NA,2025-11-12,Canisius,Mercyhurst,0,66.4,60.6,69.8,5.8,127,0.701,0.299,0
+NA,2025-11-15,Radford,Wright St.,0,74.8,69,70.4,5.8,143.8,0.701,0.299,0
+NA,2025-11-05,Marquette,Southern,0,81,75.1,73.3,5.9,156.1,0.704,0.296,NA
+NA,2025-11-15,San Francisco,Bradley,0,78.9,73,70.7,5.9,151.9,0.704,0.296,0.044
+NA,2025-11-04,Stanford,Portland St.,0,78,72,71.8,6,150,0.707,0.293,NA
+NA,2025-11-10,Eastern Kentucky,Western Kentucky,0,78,72,74.2,6,150,0.707,0.293,NA
+NA,2025-11-12,Boston University,Brown,0,69.6,63.6,68.9,6,133.2,0.707,0.293,0
+NA,2025-11-12,St. Bonaventure,Siena,0,75.6,69.6,69.4,6,145.2,0.707,0.293,0
+NA,2025-11-15,Marquette,Maryland,0,84.4,78.4,71.8,6,162.8,0.707,0.293,0
+NA,2025-11-07,Pittsburgh,Longwood,0,78.4,72.3,71.3,6.1,150.7,0.71,0.29,NA
+NA,2025-11-11,Loyola MD,NJIT,0,67.6,61.5,70.7,6.1,129.1,0.71,0.29,NA
+NA,2025-11-07,San Diego,Idaho St.,0,74.3,68.1,72.6,6.2,142.4,0.713,0.287,NA
+NA,2025-11-08,Dayton,UMBC,0,77.9,71.7,70.7,6.2,149.6,0.713,0.287,NA
+NA,2025-11-10,Pittsburgh,Eastern Michigan,0,77.6,71.4,70.4,6.2,149,0.713,0.287,NA
+NA,2025-11-10,TCU,Lamar,0,77.6,71.4,72,6.2,149,0.713,0.287,NA
+NA,2025-11-11,SMU,Murray St.,0,83.3,77.1,72.8,6.2,160.4,0.713,0.287,NA
+NA,2025-11-12,Oregon St.,North Texas,0,76.1,69.9,68.2,6.2,146,0.713,0.287,0
+NA,2025-11-15,Utah,Sam Houston St.,0,80,73.8,72,6.2,153.8,0.713,0.287,0.366
+NA,2025-11-17,Kansas St.,Tulsa,0,83.5,77.3,71.6,6.2,160.8,0.713,0.287,0.333
+NA,2025-11-11,Florida,Florida St.,0,91.1,84.8,74.4,6.3,175.9,0.717,0.283,NA
+NA,2025-11-14,McNeese,Louisiana,0,74,67.7,68.8,6.3,141.7,0.717,0.283,0.113
+NA,2025-11-14,Cal Baptist,Western Illinois,0,71.5,65.2,68.7,6.3,136.7,0.717,0.283,0.247
+NA,2025-11-05,New Mexico,East Texas A&M,0,74.2,67.8,71.6,6.4,142,0.72,0.28,NA
+NA,2025-11-08,Richmond,East Carolina,0,77.6,71.2,71.6,6.4,148.8,0.72,0.28,NA
+NA,2025-11-11,Tarleton St.,Merrimack,0,69.8,63.4,69.9,6.4,133.2,0.72,0.28,NA
+NA,2025-11-09,Howard,Grambling St.,0,71.4,64.9,72.6,6.5,136.3,0.723,0.277,NA
+NA,2025-11-11,Michigan,Wake Forest,0,90.5,84,74,6.5,174.5,0.723,0.277,NA
+NA,2025-11-11,Boise St.,UT Rio Grande Valley,0,83,76.5,72.8,6.5,159.5,0.723,0.277,NA
+NA,2025-11-09,Colorado St.,Nebraska Omaha,0,79.9,73.3,71.3,6.6,153.2,0.726,0.274,NA
+NA,2025-11-11,Rice,Stephen F. Austin,0,75.5,68.9,71,6.6,144.4,0.726,0.274,NA
+NA,2025-11-07,Grand Canyon,Youngstown St.,0,80.2,73.5,73,6.7,153.7,0.729,0.271,NA
+NA,2025-11-12,Valparaiso,Nicholls,0,72.1,65.4,71.9,6.7,137.5,0.729,0.271,0
+NA,2025-11-12,South Dakota,Southern Indiana,0,73.8,67.1,73.9,6.7,140.9,0.729,0.271,0
+NA,2025-11-04,Valparaiso,Eastern Illinois,0,70.7,63.8,71.5,6.9,134.5,0.735,0.265,NA
+NA,2025-11-04,Duke,Texas,0,89.6,82.7,71.7,6.9,172.3,0.735,0.265,NA
+NA,2025-11-05,Butler,Southern Indiana,0,78.4,71.5,72.1,6.9,149.9,0.735,0.265,NA
+NA,2025-11-07,UTSA,SIUE,0,76.1,69.2,72.8,6.9,145.3,0.735,0.265,NA
+NA,2025-11-12,Oregon,South Dakota St.,0,80.4,73.5,71.5,6.9,153.9,0.735,0.265,0.42
+NA,2025-11-12,San Francisco,Portland St.,0,80.9,74,73.5,6.9,154.9,0.735,0.265,0.113
+NA,2025-11-17,Oregon,Oregon St.,0,79.6,72.7,69.4,6.9,152.3,0.735,0.265,0.577
+NA,2025-11-04,Oregon,Hawaii,0,82.9,75.9,71.2,7,158.8,0.738,0.262,NA
+NA,2025-11-08,UC San Diego,Houston Christian,0,74,67,70.7,7,141,0.738,0.262,NA
+NA,2025-11-08,Belmont,Tennessee St.,0,79.4,72.4,74.2,7,151.8,0.738,0.262,NA
+NA,2025-11-14,Charleston Southern,Lindenwood,0,71.3,64.3,73.2,7,135.6,0.738,0.262,0
+NA,2025-11-04,Florida St.,Alcorn St.,0,75.9,68.8,71.7,7.1,144.7,0.741,0.259,NA
+NA,2025-11-04,Kansas St.,UNC Greensboro,0,77.9,70.8,70.3,7.1,148.7,0.741,0.259,NA
+NA,2025-11-15,UNC Greensboro,Austin Peay,0,72.6,65.5,71.2,7.1,138.1,0.741,0.259,0
+NA,2025-11-16,Ohio St.,Notre Dame,0,85.3,78.1,69.9,7.2,163.4,0.744,0.256,0.037
+NA,2025-11-08,St. Thomas,Army,0,72.2,64.9,70.8,7.3,137.1,0.747,0.253,NA
+NA,2025-11-09,West Virginia,Lehigh,0,75.2,67.9,69.9,7.3,143.1,0.747,0.253,NA
+NA,2025-11-11,Fordham,Wagner,0,69.2,61.9,69.9,7.3,131.1,0.747,0.253,NA
+NA,2025-11-04,Arizona St.,Southern Utah,0,79.4,71.9,73,7.5,151.3,0.752,0.248,NA
+NA,2025-11-09,Arizona St.,Utah Tech,0,78.6,71.1,72.1,7.5,149.7,0.752,0.248,NA
+NA,2025-11-12,Missouri,Minnesota,0,86.8,79.3,71.5,7.5,166.1,0.752,0.248,0
+NA,2025-11-14,Montana,Cal Poly,0,79.4,71.9,74.7,7.5,151.3,0.752,0.248,0
+NA,2025-11-14,Saint Mary's,North Texas,0,79.7,72.1,67.3,7.6,151.8,0.755,0.245,0
+NA,2025-11-16,Western Carolina,Stetson,0,74.7,67.1,73.2,7.6,141.8,0.755,0.245,0.536
+NA,2025-11-15,Nebraska Omaha,Southern Utah,0,74,66.3,71.6,7.7,140.3,0.758,0.242,0.056
+NA,2025-11-09,Dartmouth,Marist,0,73.5,65.7,71,7.8,139.2,0.761,0.239,NA
+NA,2025-11-11,Villanova,Sacred Heart,0,81,73.2,72,7.8,154.2,0.761,0.239,NA
+NA,2025-11-08,Akron,Princeton,0,80.6,72.7,72.9,7.9,153.3,0.764,0.236,NA
+NA,2025-11-15,Temple,Boston College,0,79,71.1,70.2,7.9,150.1,0.764,0.236,0
+NA,2025-11-11,Rhode Island,Stonehill,0,74.9,66.9,71.7,8,141.8,0.766,0.234,NA
+NA,2025-11-14,Rhode Island,Albany,0,76.5,68.5,71.8,8,145,0.766,0.234,0.24
+NA,2025-11-15,Longwood,Binghamton,0,73.2,65.2,70.6,8,138.4,0.766,0.234,0.439
+NA,2025-11-15,Elon,Gardner Webb,0,73,65,71.7,8,138,0.766,0.234,0
+NA,2025-11-04,Fordham,NJIT,0,71.6,63.4,71.3,8.2,135,0.772,0.228,NA
+NA,2025-11-14,Iowa,Xavier,0,82,73.8,69.3,8.2,155.8,0.772,0.228,0.087
+NA,2025-11-05,Temple,Delaware St.,0,75,66.7,73.2,8.3,141.7,0.775,0.225,NA
+NA,2025-11-08,Boise St.,Utah Valley,0,84,75.7,72.1,8.3,159.7,0.775,0.225,NA
+NA,2025-11-12,Virginia Tech,Saint Joseph's,0,83.5,75.2,72.3,8.3,158.7,0.775,0.225,0
+NA,2025-11-16,Florida,Miami FL,0,91.4,83.1,74.2,8.3,174.5,0.775,0.225,0.479
+NA,2025-11-17,Charleston,Drake,0,76,67.7,68.8,8.3,143.7,0.775,0.225,0
+NA,2025-11-05,Mississippi St.,North Alabama,0,82.3,73.8,71.8,8.5,156.1,0.78,0.22,NA
+NA,2025-11-04,Iowa,Robert Morris,0,78.2,69.6,68.9,8.6,147.8,0.783,0.217,NA
+NA,2025-11-12,Stanford,Montana St.,0,79.5,70.9,71,8.6,150.4,0.783,0.217,0.48
+NA,2025-11-16,Massachusetts,Central Connecticut,0,73.6,64.9,71.9,8.7,138.5,0.786,0.214,0.181
+NA,2025-11-04,West Virginia,Mount St. Mary's,0,77,68.2,69.6,8.8,145.2,0.788,0.212,NA
+NA,2025-11-07,Utah St.,VCU,0,89.1,80.3,73.9,8.8,169.4,0.788,0.212,NA
+NA,2025-11-04,South Carolina,North Carolina A&T,0,75.5,66.6,71.3,8.9,142.1,0.791,0.209,NA
+NA,2025-11-07,Florida St.,Alabama St.,0,79.3,70.4,73,8.9,149.7,0.791,0.209,NA
+NA,2025-11-07,Charlotte,Tennessee Tech,0,73.1,64.2,70.7,8.9,137.3,0.791,0.209,NA
+NA,2025-11-08,Kansas St.,Bellarmine,0,80.3,71.3,72.5,9,151.6,0.793,0.207,NA
+NA,2025-11-17,N.C. State,VCU,0,89.6,80.5,72.9,9.1,170.1,0.796,0.204,0.15
+NA,2025-11-04,UNLV,Tennessee Martin,0,75.5,66.3,71.2,9.2,141.8,0.799,0.201,NA
+NA,2025-11-05,La Salle,Coppin St.,0,69.6,60.4,70.3,9.2,130,0.799,0.201,NA
+NA,2025-11-10,UMass Lowell,New Haven,0,69,59.8,71.3,9.2,128.8,0.799,0.201,NA
+NA,2025-11-11,Virginia,Hampton,0,79.8,70.6,70.3,9.2,150.4,0.799,0.201,NA
+NA,2025-11-12,Pacific,Long Beach St.,0,75.3,66.1,70.6,9.2,141.4,0.799,0.201,0
+NA,2025-11-17,UC Santa Barbara,Loyola Marymount,0,78.6,69.4,68.9,9.2,148,0.799,0.201,0
+NA,2025-11-14,Tulane,New Orleans,0,78.6,69.3,71.6,9.3,147.9,0.801,0.199,0.167
+NA,2025-11-14,Rice,East Texas A&M,0,73.8,64.5,71.2,9.3,138.3,0.801,0.199,0.133
+NA,2025-11-05,Creighton,South Dakota,0,82.8,73.4,73.5,9.4,156.2,0.804,0.196,NA
+NA,2025-11-11,Maryland,Alcorn St.,0,77.5,68.1,71.2,9.4,145.6,0.804,0.196,NA
+NA,2025-11-16,UMBC,Wagner,0,71.1,61.7,70.1,9.4,132.8,0.804,0.196,0.069
+NA,2025-11-05,LSU,Tarleton St.,0,79.3,69.8,71.4,9.5,149.1,0.806,0.194,NA
+NA,2025-11-08,Toledo,Marshall,0,78.6,69,72.2,9.6,147.6,0.809,0.191,NA
+NA,2025-11-11,UAB,Alabama St.,0,79.8,70.2,73.8,9.6,150,0.809,0.191,NA
+NA,2025-11-15,Villanova,Duquesne,0,83.3,73.7,70.7,9.6,157,0.809,0.191,0.512
+NA,2025-11-08,Butler,IU Indy,0,82.7,72.9,75.9,9.8,155.6,0.814,0.186,NA
+NA,2025-11-09,San Diego St.,Idaho St.,0,79.5,69.6,69.7,9.9,149.1,0.816,0.184,NA
+NA,2025-11-12,Bradley,Tennessee Martin,0,77.6,67.7,71.3,9.9,145.3,0.816,0.184,0.433
+NA,2025-11-15,Hawaii,Utah Tech,0,78.2,68.3,70.6,9.9,146.5,0.816,0.184,0.682
+NA,2025-11-16,Kent St.,Wright St.,0,80.8,70.9,71.9,9.9,151.7,0.816,0.184,0
+NA,2025-11-08,Tulane,Texas St.,0,77.1,67.1,70.2,10,144.2,0.818,0.182,NA
+NA,2025-11-08,Stony Brook,Maine,0,71.1,61.1,70.1,10,132.2,0.818,0.182,NA
+NA,2025-11-15,Boston University,Merrimack,0,71.2,61,68.7,10.2,132.2,0.823,0.177,0
+NA,2025-11-11,North Carolina,Radford,0,85.6,75.3,71.4,10.3,160.9,0.825,0.175,NA
+NA,2025-11-12,Marquette,Little Rock,0,83.2,72.9,72.6,10.3,156.1,0.825,0.175,0.487
+NA,2025-11-15,Murray St.,Nicholls,0,78.7,68.2,72.1,10.5,146.9,0.83,0.17,0.398
+NA,2025-11-09,Hawaii,East Texas A&M,0,76,65.4,72,10.6,141.4,0.832,0.168,NA
+NA,2025-11-14,Drake,SIUE,0,76,65.4,70.2,10.6,141.4,0.832,0.168,0
+NA,2025-11-05,Indiana,Alabama A&M,0,79.4,68.5,70.8,10.9,147.9,0.839,0.161,NA
+NA,2025-11-15,Toledo,Detroit Mercy,0,77.2,66.3,71.6,10.9,143.5,0.839,0.161,0.2
+NA,2025-11-12,South Carolina,Presbyterian,0,76.1,65,68.3,11.1,141.1,0.844,0.156,0.48
+NA,2025-11-04,Kentucky,Nicholls,0,87.1,75.3,72.8,11.8,162.4,0.858,0.142,NA
+NA,2025-11-07,Cincinnati,Georgia St.,0,80.9,69.1,72.3,11.8,150,0.858,0.142,NA
+NA,2025-11-09,USC,Manhattan,0,85.5,73.6,73,11.9,159.1,0.86,0.14,NA
+NA,2025-11-07,Northwestern,Boston University,0,78.7,66.7,69.6,12,145.4,0.862,0.138,NA
+NA,2025-11-15,UNC Wilmington,USC Upstate,0,80.3,68.2,71.9,12.1,148.5,0.864,0.136,0.707
+NA,2025-11-11,High Point,Jacksonville,0,80.9,68.7,71.6,12.2,149.6,0.866,0.134,NA
+NA,2025-11-10,Utah,Holy Cross,0,79.3,66.8,72.7,12.5,146.1,0.872,0.128,NA
+NA,2025-11-14,Georgia,Georgia Tech,0,88.3,75.8,72.8,12.5,164.1,0.872,0.128,0.1
+NA,2025-11-08,Houston,Towson,0,83.5,70.8,68,12.7,154.3,0.876,0.124,NA
+NA,2025-11-08,St. Bonaventure,Canisius,0,75,62.1,69.3,12.9,137.1,0.88,0.12,NA
+NA,2025-11-14,USC,Illinois St.,0,87.9,74.9,72.2,13,162.8,0.881,0.119,0.593
+NA,2025-11-07,Seton Hall,Wagner,0,74.7,61.6,69.7,13.1,136.3,0.883,0.117,NA
+NA,2025-11-08,Loyola Marymount,Arkansas Pine Bluff,0,75.5,62.3,73.1,13.2,137.8,0.885,0.115,NA
+NA,2025-11-17,Colorado,Alabama St.,0,83,69.8,71.6,13.2,152.8,0.885,0.115,0.772
+NA,2025-11-17,Pittsburgh,Bucknell,0,79.8,66.5,69.4,13.3,146.3,0.887,0.113,0.775
+NA,2025-11-15,Virginia,Marshall,0,85.8,72.2,71,13.6,158,0.892,0.108,0.853
+NA,2025-11-17,UCF,Oakland,0,86.4,72.8,71.4,13.6,159.2,0.892,0.108,0.869
+NA,2025-11-14,Rutgers,Lehigh,0,80.1,66.4,71,13.7,146.5,0.894,0.106,0.653
+NA,2025-11-08,Tennessee,Northern Kentucky,0,82.5,68.7,70.2,13.8,151.2,0.895,0.105,NA
+NA,2025-11-16,Virginia Tech,Charlotte,0,83.7,69.5,69.2,14.2,153.2,0.902,0.098,0.819
+NA,2025-11-15,George Washington,Old Dominion,0,85.2,70.9,71.6,14.3,156.1,0.903,0.097,0.894
+NA,2025-11-04,Texas Tech,Lindenwood,0,83.1,68.7,71.2,14.4,151.8,0.905,0.095,NA
+NA,2025-11-14,Charleston,South Carolina St.,0,78.3,63.8,72.4,14.5,142.1,0.906,0.094,0.247
+NA,2025-11-05,Georgia,Maryland Eastern Shore,0,79.6,64.8,70.8,14.8,144.4,0.911,0.089,NA
+NA,2025-11-16,Purdue,Akron,0,92.5,77.7,70.8,14.8,170.2,0.911,0.089,0.926
+NA,2025-11-12,George Washington,American,0,83.5,68.5,71.9,15,152,0.914,0.086,0.693
+NA,2025-11-08,Texas,Lafayette,0,82.2,67,71.1,15.2,149.2,0.916,0.084,NA
+NA,2025-11-07,Notre Dame,Detroit Mercy,0,80.5,65.1,71,15.4,145.6,0.919,0.081,NA
+NA,2025-11-07,Mississippi,Louisiana Monroe,0,82.6,66.8,71.7,15.8,149.4,0.925,0.075,NA
+NA,2025-11-12,Colorado St.,Cal Poly,0,87.6,71.8,73.3,15.8,159.4,0.925,0.075,0.66
+NA,2025-11-07,DePaul,Stonehill,0,79.9,64,71.2,15.9,143.9,0.926,0.074,NA
+NA,2025-11-10,UCLA,West Georgia,0,82.4,66.5,70.2,15.9,148.9,0.926,0.074,NA
+NA,2025-11-08,Minnesota,Alcorn St.,0,80.9,64.9,71.1,16,145.8,0.927,0.073,NA
+NA,2025-11-11,Wisconsin,Ball St.,0,86.3,70.3,70.8,16,156.6,0.927,0.073,NA
+NA,2025-11-15,Utah St.,UTEP,0,85.8,69.8,71.4,16,155.6,0.927,0.073,0.837
+NA,2025-11-07,Iowa,Western Illinois,0,79.6,63.3,67.8,16.3,142.9,0.931,0.069,NA
+NA,2025-11-07,Virginia,North Carolina Central,0,81.6,65.2,70.9,16.4,146.8,0.932,0.068,NA
+NA,2025-11-10,LSU,New Orleans,0,85.7,69.3,72.7,16.4,155,0.932,0.068,NA
+NA,2025-11-11,Butler,Chicago St.,0,82,65.5,73.5,16.5,147.5,0.933,0.067,NA
+NA,2025-11-10,Miami FL,Stetson,0,81.7,65.1,72.2,16.6,146.8,0.934,0.066,NA
+NA,2025-11-07,UCLA,Pepperdine,0,85.5,68.7,71.2,16.8,154.2,0.937,0.063,NA
+NA,2025-11-15,Yale,Stony Brook,0,85.6,68.3,71,17.3,153.9,0.942,0.058,0.944
+NA,2025-11-04,Purdue,Evansville,0,88,70.6,70.9,17.4,158.6,0.943,0.057,NA
+NA,2025-11-07,Wisconsin,Northern Illinois,0,87.2,69.6,72.5,17.6,156.8,0.945,0.055,NA
+NA,2025-11-08,Wichita St.,Prairie View A&M,0,81.1,63.5,73.2,17.6,144.6,0.945,0.055,NA
+NA,2025-11-11,Kansas,Texas A&M Corpus Chris,0,85.3,67.7,71.1,17.6,153,0.945,0.055,NA
+NA,2025-11-07,Texas Tech,Sam Houston St.,0,88.3,70.4,71.5,17.9,158.7,0.948,0.052,NA
+NA,2025-11-07,Wake Forest,Morehead St.,0,83.5,65.2,71.6,18.3,148.7,0.952,0.048,NA
+NA,2025-11-11,Auburn,Wofford,0,86,67.6,70.8,18.4,153.6,0.953,0.047,NA
+NA,2025-11-17,Arizona St.,Georgia St.,0,83.4,64.8,70.8,18.6,148.2,0.955,0.045,1
+NA,2025-11-08,Nebraska,FIU,0,88,69.2,73,18.8,157.2,0.956,0.044,NA
+NA,2025-11-07,Clemson,Gardner Webb,0,85.1,66.2,71.7,18.9,151.3,0.957,0.043,NA
+NA,2025-11-11,Arkansas,Central Arkansas,0,85.8,66.8,72.8,19,152.6,0.958,0.042,NA
+NA,2025-11-15,Boise St.,Montana St.,0,87.5,68.3,70.6,19.2,155.8,0.96,0.04,1
+NA,2025-11-11,Boston College,Central Connecticut,0,79.2,59.7,70,19.5,138.9,0.962,0.038,NA
+NA,2025-11-16,Oklahoma St.,Texas A&M Corpus Chris,0,87.6,67.9,72.9,19.7,155.5,0.963,0.037,1
+NA,2025-11-07,Kentucky,Valparaiso,0,89.9,70,72.8,19.9,159.9,0.965,0.035,NA
+NA,2025-11-17,High Point,Canisius,0,84.1,64,70,20.1,148.1,0.966,0.034,1
+NA,2025-11-12,VCU,Saint Peter's,0,86.2,65.8,72.2,20.4,152,0.968,0.032,0.98
+NA,2025-11-11,Clemson,Morehead St.,0,86.2,65.5,70.8,20.7,151.7,0.97,0.03,NA
+NA,2025-11-11,BYU,Delaware,0,90.4,69.6,72.2,20.8,160,0.971,0.029,NA
+NA,2025-11-14,Arkansas,Samford,0,90.9,70.1,71.4,20.8,161,0.971,0.029,1
+NA,2025-11-17,Wisconsin,SIUE,0,86.8,65.9,69.7,20.9,152.7,0.971,0.029,1
+NA,2025-11-11,Arizona,Northern Arizona,0,90.9,69.7,72.8,21.2,160.6,0.973,0.027,NA
+NA,2025-11-12,Utah St.,Weber St.,0,89.4,68.2,71.7,21.2,157.6,0.973,0.027,1
+NA,2025-11-15,Minnesota,Green Bay,0,84.5,63.3,69.5,21.2,147.8,0.973,0.027,1
+NA,2025-11-10,Rutgers,Maine,0,81.9,60.6,70.9,21.3,142.5,0.974,0.026,NA
+NA,2025-11-12,Indiana,Milwaukee,0,92.8,71.3,72.5,21.5,164.1,0.975,0.025,1
+NA,2025-11-09,Georgia,Morehead St.,0,87.1,65.5,71.8,21.6,152.6,0.975,0.025,NA
+NA,2025-11-17,Tennessee,Rice,0,87.6,66,68.9,21.6,153.6,0.975,0.025,1
+NA,2025-11-15,Kansas,Princeton,0,88.4,66.7,70.8,21.7,155.1,0.976,0.024,1
+NA,2025-11-16,Cincinnati,Mount St. Mary's,0,85.8,64.1,72.2,21.7,149.9,0.976,0.024,1
+NA,2025-11-17,Clemson,North Alabama,0,87.8,66.1,69,21.7,153.9,0.976,0.024,1
+NA,2025-11-17,West Virginia,Lafayette,0,82.8,61,68.2,21.8,143.8,0.976,0.024,1
+NA,2025-11-08,Syracuse,Delaware St.,0,84.2,62.1,72.2,22.1,146.3,0.978,0.022,NA
+NA,2025-11-15,Mississippi St.,Southeastern Louisiana,0,88,65.8,71,22.2,153.8,0.978,0.022,1
+NA,2025-11-15,George Mason,New Hampshire,0,84.6,62.3,70.8,22.3,146.9,0.979,0.021,1
+NA,2025-11-07,Purdue,Oakland,0,91.1,68.6,70.1,22.5,159.7,0.98,0.02,NA
+NA,2025-11-15,St. John's,William & Mary,0,96.6,73.9,75.6,22.7,170.5,0.98,0.02,1
+NA,2025-11-16,Indiana,Incarnate Word,0,91,68.3,70.2,22.7,159.3,0.98,0.02,1
+NA,2025-11-11,Oklahoma,Arkansas Pine Bluff,0,85,62.1,73.5,22.9,147.1,0.981,0.019,NA
+NA,2025-11-12,Georgetown,Binghamton,0,84.6,61.7,70.8,22.9,146.3,0.981,0.019,1
+NA,2025-11-12,N.C. State,UNC Greensboro,0,89.9,66.9,70.9,23,156.8,0.982,0.018,1
+NA,2025-11-10,Saint Louis,Lindenwood,0,87.6,64.1,74.5,23.5,151.7,0.984,0.016,NA
+NA,2025-11-07,Illinois,Florida Gulf Coast,0,93.3,69.7,72.7,23.6,163,0.984,0.016,NA
+NA,2025-11-14,Texas Tech,Milwaukee,0,93.7,70.1,71.7,23.6,163.8,0.984,0.016,1
+NA,2025-11-08,BYU,Holy Cross,0,88.6,64.9,71.6,23.7,153.5,0.984,0.016,NA
+NA,2025-11-14,Baylor,Tarleton St.,0,89.8,65.9,70.6,23.9,155.7,0.985,0.015,1
+NA,2025-11-16,Wake Forest,UMass Lowell,0,90,66.1,73.1,23.9,156.1,0.985,0.015,1
+NA,2025-11-09,James Madison,Coppin St.,0,78.8,54.7,70.8,24.1,133.5,0.986,0.014,NA
+NA,2025-11-12,Vanderbilt,Eastern Kentucky,0,95.6,71.5,73.2,24.1,167.1,0.986,0.014,1
+NA,2025-11-15,Louisville,Ohio,0,96.9,72.7,73.6,24.2,169.6,0.986,0.014,1
+NA,2025-11-12,Houston,Oakland,0,90.9,66.3,69.6,24.6,157.2,0.987,0.013,1
+NA,2025-11-12,South Florida,Coppin St.,0,87.3,62.5,74.1,24.8,149.8,0.988,0.012,1
+NA,2025-11-14,Creighton,Maryland Eastern Shore,0,84.9,60,69.4,24.9,144.9,0.988,0.012,1
+NA,2025-11-07,Ohio St.,Purdue Fort Wayne,0,92.9,67.6,73.8,25.3,160.5,0.989,0.011,NA
+NA,2025-11-09,Missouri,VMI,0,91.4,66,73.2,25.4,157.4,0.99,0.01,NA
+NA,2025-11-11,UCF,Florida A&M,0,86.8,61.3,73.6,25.5,148.1,0.99,0.01,NA
+NA,2025-11-14,Illinois,Colgate,0,96.1,70.5,72.5,25.6,166.6,0.99,0.01,1
+NA,2025-11-11,Notre Dame,Eastern Illinois,0,84.9,59,70.3,25.9,143.9,0.991,0.009,NA
+NA,2025-11-12,Oklahoma St.,Prairie View A&M,0,91.6,65.6,74.9,26,157.2,0.991,0.009,1
+NA,2025-11-08,Duke,Western Carolina,0,93.9,67.6,72.6,26.3,161.5,0.992,0.008,NA
+NA,2025-11-15,Texas,Kansas City,0,90.6,64.2,72,26.4,154.8,0.992,0.008,1
+NA,2025-11-14,Duke,Indiana St.,0,95.5,68.9,72.3,26.6,164.4,0.992,0.008,1
+NA,2025-11-07,Murray St.,Mississippi Valley St.,0,78.1,51.3,72.3,26.8,129.4,0.993,0.007,NA
+NA,2025-11-07,Missouri,Southeast Missouri,0,91.9,64.5,72.9,27.4,156.4,0.994,0.006,NA
+NA,2025-11-07,Arizona,Utah Tech,0,94.7,67.2,74,27.5,161.9,0.994,0.006,NA
+NA,2025-11-12,Texas,Fairleigh Dickinson,0,91.8,63.5,72.8,28.3,155.3,0.995,0.005,1
+NA,2025-11-11,Ohio St.,Appalachian St.,0,90.8,62.4,70.3,28.4,153.2,0.995,0.005,NA
+NA,2025-11-17,Missouri,Prairie View A&M,0,93.5,64.8,72.6,28.7,158.3,0.995,0.005,1
+NA,2025-11-14,North Carolina,North Carolina Central,0,93.6,64,72.3,29.6,157.6,0.996,0.004,1
+NA,2025-11-17,Georgia,Florida A&M,0,94,63.8,73.8,30.2,157.8,0.997,0.003,1
+NA,2025-11-11,Nebraska,Maryland Eastern Shore,0,87.6,56.7,70.8,30.9,144.3,0.998,0.002,NA
+NA,2025-11-12,Tennessee,North Florida,0,93.7,62.2,71.8,31.5,155.9,0.998,0.002,1
+NA,2025-11-14,Kentucky,Eastern Illinois,0,93.7,62.1,71.5,31.6,155.8,0.998,0.002,1
+NA,2025-11-17,Iowa St.,Stonehill,0,91.8,60.1,70.9,31.7,151.9,0.998,0.002,1
+NA,2025-11-17,Gonzaga,Southern Utah,0,96.8,64.6,72.3,32.2,161.4,0.998,0.002,1
+NA,2025-11-15,Vanderbilt,Arkansas Pine Bluff,0,99,61.6,73.8,37.4,160.6,1,0,1
+NA,2025-11-04,UMBC,Penn State-York,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-04,SIUE,East-West University,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-04,East Tennessee St.,Converse University,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-04,Monmouth,Caldwell,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-04,Manhattan,St. Joseph's (NY),0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-04,Sacred Heart,Merchant Marine Academy,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-04,Utah Valley,West Coast Baptist,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-04,Rice,College Of Biblical Studies,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-04,Little Rock,Arkansas Baptist,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-04,Missouri St.,Missouri Southern State,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-04,New Mexico St.,Adams State,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-04,UC Santa Barbara,San Francisco State,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-04,San Diego,Occidental,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-04,Sacramento St.,Dominican (CA),0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-04,Santa Clara,Cal Poly Humboldt,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-04,Idaho St.,Park University Gilbert,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-05,Middle Tennessee,Milligan,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-05,Presbyterian,Bluefield University,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-05,Binghamton,RIT,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-05,Appalachian St.,Carolina University,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-05,UTSA,College Of Biblical Studies,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-05,Mississippi Valley St.,Mississippi University For Women,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-05,James Madison,Washington and Lee,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-05,Lafayette,Dickinson (PA),0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-05,Norfolk St.,Regent,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-05,Elon,Belmont Abbey,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-05,Prairie View A&M,Dallas,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-05,Vermont,Plattsburgh St,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-05,Mercer,LaGrange,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-05,Queens,Lynchburg,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-05,Richmond,Southern Virginia,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-05,Texas St.,Texas A&M-San Antonio,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-05,Montana,Ottawa (AZ),0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-05,Montana St.,Northwest Indian,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-05,Utah Tech,Bethesda University,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-05,Cal Poly,Pacific Lutheran,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-05,Pacific,Life Pacific,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-07,Evansville,Calumet,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-07,Incarnate Word,Jarvis Christian,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-07,Harvard,MIT,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-07,Coastal Carolina,Virginia-Lynchburg,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-07,Radford,West Virginia Wesleyan,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-07,West Georgia,Huntingdon College (AL),0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-07,Stetson,Fort Lauderdale,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-07,North Alabama,Lane College,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-07,Ball St.,Mansfield,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-07,Pennsylvania,Rowan,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-07,UConn,UMass Lowell,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-07,Miami OH,Trinity Christian (IL),0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-07,Fordham,Mount Saint Mary (NY),0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-07,Northern Colorado,Colorado Christian,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-07,Northern Arizona,Justice College,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-07,Samford,South Carolina State,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-07,UTEP,Western New Mexico,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-07,Idaho,Whitman,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-07,Sacramento St.,Jessup University,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-07,Portland St.,Northwest Indian,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-07,Delaware,Wilmington (DE),0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-08,USC Upstate,Southern Virginia,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-08,Central Arkansas,NA,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-08,Mercyhurst,NA,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-08,South Alabama,NA,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-08,Wyoming,NA,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-08,New Orleans,NA,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-08,Maryland Eastern Shore,NA,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-08,High Point,NA,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-08,Middle Tennessee,NA,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-08,Oral Roberts,NA,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-08,Missouri St.,NA,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-09,American,Pennsylvania,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-09,Purdue Fort Wayne,Dominican (IL),0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-09,North Dakota,Cal State Northridge,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-09,South Dakota,Ozark Christian,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-09,Louisiana Tech,Lyon,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-09,Evansville,Oakland City,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-09,Tennessee Martin,Kentucky Christian,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-10,Green Bay,Ripon,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-10,Jacksonville St.,Reinhardt,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-10,Southern,Ecclesia,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-10,UConn,Columbia,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-10,Furman,Columbia International,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-10,Youngstown St.,Penn State-Shenango,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-10,Gardner Webb,North Greenville,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-10,Tennessee Tech,Virginia-Lynchburg,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-10,Robert Morris,Geneva,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-10,Louisiana Monroe,Rust,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-10,McNeese,College Of Biblical Studies,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-10,Drake,Simpson College (IA),0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-10,UT Arlington,Arlington Baptist,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-10,UC Irvine,Lincoln University (CA),0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-10,California,Cal State Fullerton,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-10,Hofstra,Molloy,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-11,Abilene Christian,NA,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-11,Air Force,NA,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-11,Incarnate Word,NA,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-11,NA,NA,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-11,Albany,NA,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-11,Stony Brook,NA,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-11,Troy,NA,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-11,George Mason,NA,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-11,Detroit Mercy,NA,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-11,Providence,Pennsylvania,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-11,Towson,NA,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-11,North Dakota,NA,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-11,Tennessee St.,NA,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-11,Illinois Chicago,NA,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-11,North Dakota St.,Cal State Northridge,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-11,Southern Utah,Bethesda University,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-11,Pepperdine,Lincoln University (CA),0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-11,New Mexico St.,NA,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-11,NA,Western Illinois,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-11,IU Indy,NA,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-12,VMI,Virginia-Lynchburg,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-12,North Carolina Central,Bluefield State,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-12,Kennesaw St.,Point University,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-12,USC Upstate,Bob Jones,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-12,New Hampshire,Emmanuel (MA),0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-12,Bellarmine,Hanover,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-12,Akron,Penn State-Shenango,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-12,Marist,Vassar,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-12,Southeast Missouri,Webster,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-12,North Dakota St.,St. Scholastica,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-12,Utah Valley,Westminster (UT),0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-12,Hawaii,Mississippi Valley St.,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-14,Georgia Southern,Johnson C Smith,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-14,Navy,Washington College (MD),0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-14,Alabama St.,Virginia-Lynchburg,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-14,Mississippi,Cal State Bakersfield,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-14,Utah Tech,Mississippi Valley St.,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-14,Northwestern St.,Ecclesia,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-15,North Florida,New College (FL),0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-15,Purdue Fort Wayne,Boyce,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-15,Oakland,Defiance,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-15,American,Central Penn,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-15,Lipscomb,Bryan (TN),0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-15,Cal State Fullerton,Pacific,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-15,UConn,BYU,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-15,Rider,Eastern University (PA),0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-15,Long Island University,James Madison,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-15,Southern,Champion Christian,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-15,Dayton,Bethune-Cookman,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-15,Arkansas St.,Christian Brothers,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-15,Manhattan,Mississippi Valley St.,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-15,Buffalo,RIT,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-16,Morehead St.,Kentucky Christian,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-16,Northern Kentucky,NA,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-16,Southern Indiana,NA,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-16,Fordham,NA,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-16,Cal State Northridge,Troy,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-17,Liberty,Carolina University,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-17,Florida Atlantic,Coastal Georgia,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-17,Pennsylvania,Saint Joseph's,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-17,UT Rio Grande Valley,Southwestern Adventist,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-17,UAB,Rhodes,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-17,South Dakota St.,Peru State,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-17,Tarleton St.,Angelo State,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-17,Western Illinois,Coe,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-17,San Jose St.,Bethesda University,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-17,Portland St.,Cal State Bakersfield,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-17,Eastern Washington,Eastern Oregon,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-18,Kentucky,Michigan St.,0,90.1,81.8,71,8.3,171.9,0.775,0.225,0.213
+NA,2025-11-18,Albany,Paul Smith's,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-18,Rutgers,American,0,81,66,70,15,147,0.914,0.08599999999999997,0.856
+NA,2025-11-18,Buffalo,Vermont,0,70.4,68.4,68.8,2,138.8,0.572,0.4280000000000001,0
+NA,2025-11-18,North Carolina,Navy,0,91.3,71.4,72.3,19.9,162.7,0.965,0.03500000000000003,1
+NA,2025-11-18,Dartmouth,Maine-Augusta,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-18,Delaware St.,Cheyney (PA),0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-18,FIU,Fort Lauderdale,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-18,Delaware,Saint Peter's,0,70.7,63.6,68.8,7.1,134.3,0.741,0.259,0
+NA,2025-11-18,Drexel,NJIT,0,68.8,61.2,69.4,7.6,130,0.755,0.245,0
+NA,2025-11-18,James Madison,Towson,0,74.4,65.4,68.1,9,139.8,0.793,0.20699999999999996,0.006
+NA,2025-11-18,Seton Hall,New Haven,0,78.7,57.1,67.7,21.6,135.8,0.975,0.02500000000000002,1
+NA,2025-11-18,Providence,New Hampshire,0,89.5,65.2,72.9,24.3,154.7,0.986,0.01400000000000001,1
+NA,2025-11-18,Florida St.,Tennessee Martin,0,85.4,70.7,73,14.7,156.1,0.909,0.09099999999999996,0.775
+NA,2025-11-18,South Carolina,Radford,0,80.5,70.9,70.7,9.6,151.4,0.809,0.19099999999999995,0.617
+NA,2025-11-18,Iona,Princeton,0,75.6,69.5,72.4,6.1,145.1,0.71,0.29000000000000004,0
+NA,2025-11-18,Xavier,Old Dominion,0,76.5,71.4,70.8,5.1,147.9,0.679,0.32099999999999995,0.349
+NA,2025-11-18,Detroit Mercy,Eastern Michigan,0,70.8,68,72.2,2.8,138.8,0.6,0.4,0
+NA,2025-11-18,George Mason,Jacksonville,0,77.7,65.7,68.7,12,143.4,0.862,0.138,0.804
+NA,2025-11-18,Longwood,Maryland Eastern Shore,0,73.6,61,69.7,12.6,134.6,0.874,0.126,0.617
+NA,2025-11-18,Kent St.,Eastern Kentucky,0,79.2,71.3,71.9,7.9,150.5,0.764,0.236,0.106
+NA,2025-11-18,Charleston Southern,IU Indy,0,70.4,71.2,74.9,-0.8,141.6,0.471,0.529,0
+NA,2025-11-18,UNC Wilmington,East Carolina,0,76.9,68.5,70.1,8.4,145.4,0.777,0.223,0
+NA,2025-11-18,Columbia,Boston University,0,68.2,68.6,68.2,-0.4,136.8,0.485,0.515,0
+NA,2025-11-18,Boston College,Hampton,0,75.9,67.3,68.9,8.6,143.2,0.783,0.21699999999999997,0.626
+NA,2025-11-18,Brown,Holy Cross,0,65.3,65.1,68.8,0.2,130.4,0.507,0.493,0
+NA,2025-11-18,Lehigh,Saint Francis,0,69.1,64.3,71.4,4.8,133.4,0.669,0.33099999999999996,0.181
+NA,2025-11-18,Fairleigh Dickinson,St. Elizabeth,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-18,Morgan St.,North Carolina A&T,0,69.3,64,73.4,5.3,133.3,0.685,0.31499999999999995,0
+NA,2025-11-18,North Carolina Central,Toccoa Falls,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-18,Georgia Tech,Georgia Southern,0,83.7,74.2,73.8,9.5,157.9,0.806,0.19399999999999995,0.756
+NA,2025-11-18,Western Kentucky,Bethel (TN),0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-18,Arkansas,Winthrop,0,89.4,76.6,73.7,12.8,166,0.878,0.122,0.821
+NA,2025-11-18,LSU,Alcorn St.,0,90.1,63.8,71.2,26.3,153.9,0.992,0.008,1
+NA,2025-11-18,Oral Roberts,Haskell,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-18,Mississippi,Austin Peay,0,87.2,66.4,70.2,20.8,153.6,0.971,0.02900000000000002,1
+NA,2025-11-18,Texas A&M,Montana,0,84.9,75.8,72.7,9.1,160.7,0.796,0.20399999999999996,0.626
+NA,2025-11-18,Southern Miss,William Carey,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-18,Cornell,Army,0,81.7,67.5,72.3,14.2,149.2,0.902,0.09799999999999998,0.845
+NA,2025-11-18,Northern Arizona,Embry-Riddle (AZ),0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-18,DePaul,Gardner Webb,0,81,67.5,72.2,13.5,148.5,0.89,0.11,0.781
+NA,2025-11-18,Murray St.,Little Rock,0,78.9,70.6,71.8,8.3,149.5,0.775,0.225,0.187
+NA,2025-11-18,Evansville,UT Arlington,0,70.8,68.4,70.7,2.4,139.2,0.586,0.414,0.05
+NA,2025-11-18,Texas St.,Abilene Christian,0,71.1,66.9,69.9,4.2,138,0.649,0.351,0
+NA,2025-11-18,Minnesota,Chicago St.,0,83.4,60.9,69.1,22.5,144.3,0.98,0.02000000000000001,1
+NA,2025-11-18,Northern Iowa,Northern Illinois,0,80.3,66.5,69.8,13.8,146.8,0.895,0.10499999999999998,0.831
+NA,2025-11-18,SMU,Arkansas Pine Bluff,0,93,63,73.1,30,156,0.997,0.003,1
+NA,2025-11-18,Yale,Rhode Island,0,82.1,73.8,70.2,8.3,155.9,0.775,0.225,0.137
+NA,2025-11-18,Iowa,Southeast Missouri,0,87,66.7,70.2,20.3,153.7,0.968,0.03200000000000003,1
+NA,2025-11-18,Duke,Kansas,0,90.2,81.9,70.6,8.3,172.1,0.775,0.225,0.175
+NA,2025-11-18,Fresno St.,Stephen F. Austin,0,74,71.2,71.1,2.8,145.2,0.6,0.4,0
+NA,2025-11-18,San Diego,Grambling St.,0,73.4,65.8,70.8,7.6,139.2,0.755,0.245,0
+NA,2025-11-18,Boise St.,Wichita St.,0,80.2,78.2,70.4,2,158.4,0.572,0.4280000000000001,0.056
+NA,2025-11-18,Utah,Purdue Fort Wayne,0,82.7,71,72.6,11.7,153.7,0.856,0.14400000000000002,0.707
+NA,2025-11-18,Syracuse,Monmouth,0,86.2,67.8,70.8,18.4,154,0.953,0.04700000000000004,1
+NA,2025-11-18,Texas,Rider,0,85.6,61.9,68.9,23.7,147.5,0.984,0.01600000000000001,1
+NA,2025-11-18,Pepperdine,New Orleans,0,72.2,70.5,71.2,1.7,142.7,0.561,0.43899999999999995,0
+NA,2025-11-18,Washington,Southern,0,86.3,70.9,71.4,15.4,157.2,0.919,0.08099999999999996,0.825
+NA,2025-11-18,San Francisco,Northwestern St.,0,82,65.8,69.2,16.2,147.8,0.93,0.06999999999999995,0.925
+NA,2025-11-18,Nevada,UC Davis,0,78.3,66.9,69,11.4,145.2,0.85,0.15000000000000002,0.593
+NA,2025-11-18,San Diego St.,Troy,0,84.1,71,70.2,13.1,155.1,0.883,0.117,0.781
+NA,2025-11-18,Santa Clara,Idaho St.,0,83.4,68.5,68.7,14.9,151.9,0.912,0.08799999999999997,0.844
+NA,2025-11-18,Cal Baptist,UC Riverside,0,72.7,67.1,69.8,5.6,139.8,0.695,0.30500000000000005,0.131
+NA,2025-11-18,Stanford,Louisiana,0,80.8,66.7,69.7,14.1,147.5,0.9,0.09999999999999998,0.926
+NA,2025-11-18,California,Presbyterian,0,81.9,64.9,69,17,146.8,0.939,0.06100000000000005,0.95
+NA,2025-11-18,UCLA,Sacramento St.,0,86.8,64.7,69.2,22.1,151.5,0.978,0.02200000000000002,1
+NA,2025-11-18,Coppin St.,Central Penn,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-18,UTSA,Southwestern Christian,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-19,Air Force,Alabama St.,0,66.1,64.6,69.2,1.5,130.7,0.554,0.4459999999999999,0
+NA,2025-11-19,Binghamton,Misericordia,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-19,Michigan,Middle Tennessee,0,91,70.4,72.1,20.6,161.4,0.969,0.03100000000000002,1
+NA,2025-11-19,Furman,Ohio Christian,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-19,Penn St.,Harvard,0,78.9,69.4,68.8,9.5,148.3,0.806,0.19399999999999995,0.512
+NA,2025-11-19,UConn,Arizona,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-19,The Citadel,North Greenville,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-19,South Carolina St.,Chattanooga,0,68,75.8,71.4,-7.8,143.8,0.239,0.761,0.666
+NA,2025-11-19,Jacksonville St.,South Alabama,0,70.2,67.5,68,2.7,137.7,0.597,0.403,0
+NA,2025-11-19,Ohio,Bethune-Cookman,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-19,Indiana St.,Louisiana Tech,0,74.4,67.9,70.8,6.5,142.3,0.723,0.277,0
+NA,2025-11-19,Temple,Hofstra,0,77.8,69.7,70.2,8.1,147.5,0.769,0.231,0
+NA,2025-11-19,USC Upstate,Tennessee Tech,0,68.8,62.9,70.9,5.9,131.7,0.704,0.29600000000000004,0
+NA,2025-11-19,Stetson,Howard,0,65.7,65.4,70.9,0.3,131.1,0.511,0.489,0
+NA,2025-11-19,Wofford,North Florida,0,73.2,68.5,71.8,4.7,141.7,0.665,0.33499999999999996,0.231
+NA,2025-11-19,Bowling Green,William & Mary,0,77.4,76.3,74.3,1.1,153.7,0.54,0.46,0.087
+NA,2025-11-19,Samford,Florida Gulf Coast,0,73.2,70.1,69.3,3.1,143.3,0.611,0.389,0
+NA,2025-11-19,Toledo,Youngstown St.,0,77.6,70.5,70.7,7.1,148.1,0.741,0.259,0
+NA,2025-11-19,Cleveland St.,Valparaiso,0,74.7,66.1,71.3,8.6,140.8,0.783,0.21699999999999997,0
+NA,2025-11-19,La Salle,Villanova,0,70.2,82.2,68.2,-12,152.4,0.138,0.862,0.987
+NA,2025-11-19,Quinnipiac,City College NY,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-19,Virginia Tech,Bryant,0,87.6,65,70.8,22.6,152.6,0.98,0.02000000000000001,1
+NA,2025-11-19,Notre Dame,Bellarmine,0,86.9,64.8,69,22.1,151.7,0.978,0.02200000000000002,1
+NA,2025-11-19,Richmond,VMI,0,78.9,69.1,71.1,9.8,148,0.814,0.18600000000000003,0.536
+NA,2025-11-19,George Washington,UMBC,0,89.3,70,72.3,19.3,159.3,0.96,0.04000000000000003,1
+NA,2025-11-19,Duquesne,Loyola MD,0,79.6,67.5,70.4,12.1,147.1,0.864,0.136,0.788
+NA,2025-11-19,Maryland,Mount St. Mary's,0,83.9,64.4,69.9,19.5,148.3,0.962,0.03800000000000003,1
+NA,2025-11-19,Southeastern Louisiana,William Carey,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-19,East Texas A&M,Dallas Christian,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-19,Western Carolina,UNC Asheville,0,70.6,71.3,72.1,-0.7,141.9,0.475,0.525,0
+NA,2025-11-19,Sam Houston St.,Wyoming,0,77,71.6,71.4,5.4,148.6,0.688,0.31200000000000006,0
+NA,2025-11-19,Merrimack,Maine,0,69.3,60.5,68.8,8.8,129.8,0.788,0.21199999999999997,0
+NA,2025-11-19,Marquette,Dayton,0,82.8,79.4,71.4,3.4,162.2,0.621,0.379,0
+NA,2025-11-19,Nebraska Omaha,Concordia-Nebraska,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-19,North Dakota St.,Jamestown,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-19,Utah Valley,UC Irvine,0,79.3,71.1,72.3,8.2,150.4,0.772,0.228,0
+NA,2025-11-19,Bradley,UMass Lowell,0,80.6,66.8,70.8,13.8,147.4,0.895,0.10499999999999998,0.918
+NA,2025-11-19,Eastern Illinois,Tiffin,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-19,Creighton,North Dakota,0,89.3,66.2,70.5,23.1,155.5,0.982,0.01800000000000001,1
+NA,2025-11-19,Oklahoma St.,South Florida,0,85,85,75,0,170,0.5,0.5,0
+NA,2025-11-19,TCU,Kansas City,0,84.2,65,70.8,19.2,149.2,0.96,0.04000000000000003,1
+NA,2025-11-19,Belmont,Lipscomb,0,80.4,70.1,71.1,10.3,150.5,0.825,0.17500000000000004,0.707
+NA,2025-11-19,Illinois,Alabama,0,93.6,90.2,74.2,3.4,183.8,0.621,0.379,0.013
+NA,2025-11-19,Auburn,Jackson St.,0,90.3,66.1,71.2,24.2,156.4,0.986,0.01400000000000001,1
+NA,2025-11-19,UTEP,St. Thomas (TX),0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-19,Saint Mary's,Arkansas St.,0,88.1,69.3,70.2,18.8,157.4,0.956,0.04400000000000004,1
+NA,2025-11-19,Weber St.,Campbell,0,72.4,70.8,71.7,1.6,143.2,0.558,0.4419999999999999,0
+NA,2025-11-19,Portland St.,Evergreen State,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-19,Long Beach St.,Nobel,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-19,Washington St.,Southern Utah,0,76.1,68.2,71.6,7.9,144.3,0.764,0.236,0.238
+NA,2025-11-20,Illinois Chicago,High Point,0,69.94125065029652,73.1725155834697,63.8,4.00285714285714,143.11376623376626,0.402,0.598,NA
+NA,2025-11-20,Marshall,Arkansas Pine Bluff,0,78.43848311688313,62.375283116883125,66.5,22.502857142857145,140.81376623376624,0.892,0.10799999999999998,NA
+NA,2025-11-20,Purdue,Memphis,0,84.4426808165239,71.77108541724233,63.6,19.30285714285714,156.21376623376625,0.835,0.16500000000000004,NA
+NA,2025-11-20,Montana St.,Nobel,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-20,Indiana,Lindenwood,0,83.99066250681301,60.02310372695323,64.2,30.10285714285714,144.01376623376623,0.967,0.03300000000000003,NA
+NA,2025-11-20,St. Bonaventure,Robert Morris,0,70.12171738408765,64.79204884967861,62.1,12.20285714285714,134.91376623376624,0.659,0.34099999999999997,NA
+NA,2025-11-20,Stony Brook,Brown,0,66.45886123834671,59.85490499541952,61.4,13.40285714285714,126.31376623376624,0.694,0.30600000000000005,NA
+NA,2025-11-20,St. John's,Bucknell,0,84.7397358604698,62.774030373296426,64.9,28.20285714285714,147.51376623376623,0.954,0.04600000000000004,NA
+NA,2025-11-20,Tennessee,Tennessee St.,0,83.6227432638536,62.69102296991266,64,27.20285714285714,146.31376623376624,0.946,0.05400000000000005,NA
+NA,2025-11-20,Delaware St.,NA,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-20,Cornell,Colgate,0,71.99589148715363,67.71787474661262,64.6,11.20285714285714,139.71376623376625,0.629,0.371,NA
+NA,2025-11-20,Nebraska,New Mexico,0,79.50826970090792,69.20549653285833,63.6,17.002857142857142,148.71376623376625,0.786,0.21399999999999997,NA
+NA,2025-11-20,Vanderbilt,Texas Southern,0,87.28968024331473,62.42408599045153,64.9,31.00285714285714,149.71376623376625,0.972,0.02800000000000002,NA
+NA,2025-11-20,Princeton,Northeastern,0,66.33232123485107,65.18144499891515,63.4,8.202857142857141,131.51376623376623,0.535,0.465,NA
+NA,2025-11-20,Florida Atlantic,Pacific,0,72.21132203126217,67.2024442025041,63.6,11.90285714285714,139.41376623376624,0.65,0.35,NA
+NA,2025-11-20,Queens,UNC Greensboro,0,68.72905980617323,63.18470642759303,63.5,12.40285714285714,131.91376623376624,0.665,0.33499999999999996,NA
+NA,2025-11-20,Wright St.,NA,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-20,Central Michigan,Northern Kentucky,0,65.5004986755606,61.41326755820563,62.8,11.00285714285714,126.91376623376624,0.623,0.377,NA
+NA,2025-11-20,Iowa,Chicago St.,0,80.90822150617916,57.1055447275871,61.3,29.90285714285714,138.01376623376623,0.966,0.03400000000000003,NA
+NA,2025-11-20,Miami OH,Mercyhurst,0,74.08052489177491,61.333241341991354,62.9,19.30285714285714,135.41376623376624,0.837,0.16300000000000003,NA
+NA,2025-11-20,UCF,Pittsburgh,0,77.3419917687946,70.47177446497166,63.3,13.70285714285714,147.81376623376624,0.701,0.29900000000000004,NA
+NA,2025-11-20,Fordham,LIU,0,67.1175094379305,62.196256795835744,63.2,11.80285714285714,129.31376623376624,0.647,0.353,NA
+NA,2025-11-20,Miami FL,Elon,0,80.70460087565353,65.70916535811274,64,21.502857142857145,146.41376623376624,0.876,0.124,NA
+NA,2025-11-20,Houston Christian,College Of Biblical Studies,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-20,Ohio St.,Western Michigan,0,82.66921415694787,64.34455207681836,64.3,24.70285714285714,147.01376623376623,0.921,0.07899999999999996,NA
+NA,2025-11-20,Rice,Tarleton St.,0,67.49750537232552,63.416260861440726,62.3,11.00285714285714,130.91376623376624,0.623,0.377,NA
+NA,2025-11-20,Oklahoma,Oral Roberts,0,82.34995695470607,64.96380927906017,64.2,23.80285714285714,147.31376623376624,0.909,0.09099999999999996,NA
+NA,2025-11-20,North Texas,Central Arkansas,0,74.35735838629456,58.35640784747168,62.2,22.40285714285714,132.71376623376625,0.891,0.109,NA
+NA,2025-11-20,Illinois St.,NA,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-20,Missouri,South Dakota,0,85.67670545596675,66.3370607777995,65.4,25.70285714285714,152.01376623376623,0.932,0.06799999999999995,NA
+NA,2025-11-20,Texas Tech,Wake Forest,0,81.64033284081188,74.47343339295436,63.8,14.002857142857142,156.11376623376626,0.709,0.29100000000000004,NA
+NA,2025-11-20,Houston,Rider,0,82.57595547309833,55.53781076066792,61,33.00285714285714,138.11376623376626,0.981,0.01900000000000001,NA
+NA,2025-11-20,Utah,Cal Poly,0,76.17071034456872,68.0430558891975,66.5,14.90285714285714,144.21376623376625,0.734,0.266,NA
+NA,2025-11-20,Kansas St.,Mississippi St.,0,79.66289614704233,76.65087008672391,65.6,10.00285714285714,156.31376623376624,0.592,0.408,NA
+NA,2025-11-20,USC,Troy,0,83.36755470073406,69.6462115330322,65,20.30285714285714,153.01376623376623,0.854,0.14600000000000002,NA
+NA,2025-11-20,UNLV,Saint Joseph's,0,76.28382382834558,67.52994240542067,65.1,15.502857142857142,143.81376623376624,0.75,0.25,NA
+NA,2025-11-20,Hawaii,Arizona St.,0,71.89429920728622,72.51946702648002,64.1,6.502857142857141,144.41376623376624,0.481,0.519,NA
+NA,2025-11-20,Incarnate Word,Southern Indiana,0,69.67299072356215,62.14077551020409,64.2,14.30285714285714,131.81376623376624,0.719,0.281,NA
+NA,2025-11-21,Alabama St.,IU Indy,0,65.94820379930628,68.66556243445996,67.2,4.50285714285714,134.61376623376626,0.417,0.583,NA
+NA,2025-11-21,South Carolina,Butler,0,75.23325400349826,73.880512230268,64,8.40285714285714,149.11376623376626,0.541,0.459,NA
+NA,2025-11-21,Charleston,Massachusetts,0,73.58405206531619,65.12971416845006,65,15.20285714285714,138.71376623376625,0.742,0.258,NA
+NA,2025-11-21,UT Arlington,Campbell,0,68.409103806812,68.30466242695427,64.3,7.20285714285714,136.71376623376625,0.503,0.497,NA
+NA,2025-11-21,Idaho St.,Justice College,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-21,Boston College,Davidson,0,68.17605253837073,69.63771369539552,62.1,5.702857142857141,137.81376623376624,0.455,0.5449999999999999,NA
+NA,2025-11-21,BYU,Wisconsin,0,81.867051460828975,78.54671477293729,63.2,10.30285714285714,160.41376623376624,0.601,0.399,NA
+NA,2025-11-21,Virginia,Northwestern,0,76.90026064717406,72.11350558659218,61.4,11.70285714285714,149.01376623376623,0.644,0.356,NA
+NA,2025-11-21,Akron,Iona,0,77.72218745763632,71.79157877612994,66.7,12.80285714285714,149.51376623376623,0.676,0.32399999999999995,NA
+NA,2025-11-21,Florida St.,Georgia Southern,0,82.7545725440204,69.75919368974584,66.7,19.60285714285714,152.51376623376623,0.841,0.15900000000000003,NA
+NA,2025-11-21,Stonehill,Lafayette,0,59.95931138628814,61.95445484747811,62.8,5.202857142857141,121.91376623376624,0.439,0.5609999999999999,NA
+NA,2025-11-21,Air Force,SIUE,0,62.78423365475726,59.52953257900898,60.8,10.20285714285714,122.31376623376624,0.599,0.401,NA
+NA,2025-11-21,Lehigh,Columbia,0,65.32799849061351,64.38576774315274,63.1,8.00285714285714,129.71376623376625,0.529,0.471,NA
+NA,2025-11-21,Cincinnati,Louisville,0,75.99885411611821,87.71491211764804,66.6,-4.19714285714286,163.71376623376625,0.184,0.8160000000000001,NA
+NA,2025-11-21,Michigan St.,Detroit Mercy,0,83.48924800090738,59.72451823285884,64,29.90285714285714,143.21376623376625,0.966,0.03400000000000003,NA
+NA,2025-11-21,Eastern Michigan,Oakland,0,65.13853946993446,68.27522676383178,63.1,4.1028571428571405,133.41376623376624,0.405,0.595,NA
+NA,2025-11-21,Appalachian St.,Charlotte,0,61.95851567733432,64.05525055643193,59.3,5.1028571428571405,126.01376623376623,0.436,0.5640000000000001,NA
+NA,2025-11-21,Rutgers,Central Connecticut,0,73.99576591110753,60.61800032265871,62.5,19.90285714285714,134.61376623376626,0.848,0.15200000000000002,NA
+NA,2025-11-21,Clemson,West Virginia,0,75.9645231991436,68.14924303462266,59.9,14.60285714285714,144.11376623376626,0.726,0.274,NA
+NA,2025-11-21,Duke,Niagara,0,85.07039740069733,57.44336883306892,61.7,33.60285714285714,142.51376623376623,0.983,0.01700000000000001,NA
+NA,2025-11-21,Florida,Merrimack,0,86.16159109047378,62.85217514329246,64.8,29.50285714285714,149.01376623376623,0.964,0.03600000000000003,NA
+NA,2025-11-21,Kentucky,Loyola MD,0,85.5773256849158,61.736440548850446,63.9,30.00285714285714,147.31376623376624,0.967,0.03300000000000003,NA
+NA,2025-11-21,New Mexico,Mississippi St.,0,72.12732631578947,76.18643991797677,64.6,3.2028571428571406,148.31376623376624,0.377,0.623,NA
+NA,2025-11-21,Western Illinois,Coastal Carolina,0,62.571702122919966,59.84206411084627,60.8,9.70285714285714,122.41376623376624,0.583,0.417,NA
+NA,2025-11-21,Wofford,NA,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-21,West Georgia,USC Upstate,0,65.58557642521549,62.128189808550765,64.2,10.40285714285714,127.71376623376624,0.605,0.395,NA
+NA,2025-11-21,East Tennessee St.,Morehead St.,0,67.80904194846687,63.20472428529936,62.8,11.502857142857142,131.01376623376623,0.638,0.362,NA
+NA,2025-11-21,Memphis,Wake Forest,0,78.84372819975223,76.87003803401403,66.4,9.00285714285714,155.71376623376625,0.56,0.43999999999999995,NA
+NA,2025-11-21,Radford,UNC Wilmington,0,67.38230531958433,68.53146091418189,63,6.00285714285714,135.91376623376624,0.465,0.5349999999999999,NA
+NA,2025-11-21,Siena,Albany,0,66.6085885473355,62.10517768643074,62.6,11.40285714285714,128.71376623376625,0.635,0.365,NA
+NA,2025-11-21,East Carolina,Charleston Southern,0,67.13892749769916,65.67483873606709,65,8.50285714285714,132.81376623376624,0.545,0.455,NA
+NA,2025-11-21,Canisius,Maryland Eastern Shore,0,60.284855552610665,53.32891068115559,60.2,13.70285714285714,113.61376623376624,0.704,0.29600000000000004,NA
+NA,2025-11-21,Marist,Army,0,69.67679091656085,57.8369753172054,62.2,18.40285714285714,127.51376623376623,0.819,0.18100000000000005,NA
+NA,2025-11-21,Old Dominion,Morgan St.,0,65.51543891792855,60.798327315837696,63.7,11.60285714285714,126.31376623376624,0.642,0.358,NA
+NA,2025-11-21,Sacred Heart,Holy Cross,0,65.023938812865,59.98982742090126,62.7,11.90285714285714,125.01376623376623,0.651,0.349,NA
+NA,2025-11-21,Drexel,Pennsylvania,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-21,Drake,NA,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-21,Northern Colorado,St. Thomas,0,70.05981573813136,67.55395049563488,64.1,9.50285714285714,137.61376623376626,0.576,0.424,NA
+NA,2025-11-21,UAB,South Alabama,0,72.53118344521197,66.58258278855429,63.7,12.80285714285714,139.11376623376626,0.676,0.32399999999999995,NA
+NA,2025-11-21,Belmont,NA,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-21,Arkansas,Jackson St.,0,82.59779443732234,63.0159717964439,64.9,25.90285714285714,145.61376623376626,0.934,0.06599999999999995,NA
+NA,2025-11-21,South Dakota St.,Georgia St.,0,68.76552521314963,61.64824102061663,63.2,13.90285714285714,130.41376623376624,0.708,0.29200000000000004,NA
+NA,2025-11-21,LSU,Nebraska Omaha,0,82.72086700755692,66.59289922620934,64,22.60285714285714,149.31376623376624,0.893,0.10699999999999998,NA
+NA,2025-11-21,Tulsa,Austin Peay,0,75.05479088458712,63.25897534917913,63.9,18.40285714285714,138.31376623376624,0.818,0.18200000000000005,NA
+NA,2025-11-21,Norfolk St.,Hampton,0,62.411776859504144,62.201989374262105,61.3,7.302857142857141,124.61376623376624,0.506,0.494,NA
+NA,2025-11-21,Texas St.,Little Rock,0,63.50928351582357,63.40448271794267,61.2,7.20285714285714,126.91376623376624,0.503,0.497,NA
+NA,2025-11-21,Oregon St.,Evansville,0,68.77045371027687,61.44331252348938,61.5,14.10285714285714,130.21376623376625,0.713,0.28700000000000003,NA
+NA,2025-11-21,Texas A&M,Manhattan,0,81.32253472574267,65.39123150802355,64.3,22.40285714285714,146.71376623376625,0.89,0.11,NA
+NA,2025-11-21,Saint Louis,Purdue Fort Wayne,0,82.11447901782871,66.39928721593753,65.9,22.20285714285714,148.51376623376623,0.887,0.113,NA
+NA,2025-11-21,Loyola Chicago,Northern Illinois,0,68.02074184807998,62.89302438568626,62.7,12.002857142857142,130.91376623376624,0.653,0.347,NA
+NA,2025-11-21,San Diego,UC Riverside,0,69.54901778032693,63.06474845343931,64.4,13.30285714285714,132.61376623376623,0.691,0.30900000000000005,NA
+NA,2025-11-21,Pepperdine,Stephen F. Austin,0,68.4588320770139,66.05493415675234,63,9.40285714285714,134.51376623376623,0.573,0.4270000000000001,NA
+NA,2025-11-21,Utah Tech,Nobel,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-21,Colorado St.,Denver,0,80.36468591859706,62.749080315169174,61.6,24.00285714285714,143.11376623376626,0.912,0.08799999999999997,NA
+NA,2025-11-21,Grand Canyon,Northwestern St.,0,76.48973850999302,62.92402772377324,62.6,20.10285714285714,139.41376623376624,0.852,0.14800000000000002,NA
+NA,2025-11-21,New Mexico St.,Samford,0,66.82519419163515,65.98857204213111,61.7,7.90285714285714,132.81376623376624,0.526,0.474,NA
+NA,2025-11-21,Colorado,UC Davis,0,76.05579715890961,64.05796907485664,63.8,18.60285714285714,140.11376623376626,0.822,0.17800000000000005,NA
+NA,2025-11-21,SMU,Arkansas St.,0,82.958192957485,69.75557327628124,65.8,19.80285714285714,152.71376623376625,0.845,0.15500000000000003,NA
+NA,2025-11-21,Xavier,Georgia,0,76.87579345787903,78.53797277588721,66.4,5.50285714285714,155.41376623376624,0.449,0.5509999999999999,NA
+NA,2025-11-21,Fresno St.,New Orleans,0,69.45351760538928,67.26024862837698,64.6,9.20285714285714,136.71376623376625,0.567,0.4330000000000001,NA
+NA,2025-11-21,Purdue,Texas Tech,0,82.22927819548873,75.58448803827751,61.2,13.502857142857142,157.81376623376624,0.695,0.30500000000000005,NA
+NA,2025-11-21,Nebraska,Kansas St.,0,81.25788106630213,78.45588516746412,66.1,9.80285714285714,159.71376623376625,0.585,0.415,NA
+NA,2025-11-21,San Jose St.,Southern,0,70.92958347868557,65.18418275508068,63.8,12.60285714285714,136.11376623376626,0.671,0.32899999999999996,NA
+NA,2025-11-21,Santa Clara,Louisiana,0,77.11344296690595,62.40032326686029,62,21.20285714285714,139.51376623376623,0.871,0.129,NA
+NA,2025-11-21,Cal Baptist,Grambling St.,0,68.12538914323088,62.78837709053537,63,12.20285714285714,130.91376623376624,0.659,0.34099999999999997,NA
+NA,2025-11-21,Long Beach St.,Montana St.,0,64.62108612885486,63.99268010491137,62,7.70285714285714,128.61376623376623,0.519,0.481,NA
+NA,2025-11-21,Portland,Cal State Fullerton,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-21,Stanford,Seattle,0,74.57971125510137,70.93405497866486,64.7,10.60285714285714,145.51376623376623,0.61,0.39,NA
+NA,2025-11-21,California,Sacramento St.,0,78.78955535031007,64.82421088345617,64.4,20.502857142857145,143.61376623376626,0.859,0.141,NA
+NA,2025-11-21,UCLA,Presbyterian,0,75.9182345013477,57.09553173241853,59.2,25.10285714285714,133.01376623376623,0.926,0.07399999999999995,NA
+NA,2025-11-21,William & Mary,Regent,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-21,Yale,Green Bay,0,77.21538640731467,62.39837982645158,61.7,21.30285714285714,139.61376623376626,0.873,0.127,NA
+NA,2025-11-21,Tulane,Utah St.,0,69.53685401279482,78.17691222097142,62.6,-1.1971428571428602,147.71376623376625,0.253,0.747,NA
+NA,2025-11-24,Toledo,Troy,0,73.84448705141013,67.1692791823561,63.3,13.502857142857142,141.01376623376623,0.696,0.30400000000000005,NA
+NA,2025-11-24,Towson,Rhode Island,0,66.67088456435206,68.3428816694142,60.9,5.50285714285714,135.01376623376623,0.449,0.5509999999999999,NA
+NA,2025-11-24,Pacific,Stony Brook,0,66.02542782576276,65.18833840800347,61.9,7.90285714285714,131.21376623376625,0.526,0.474,NA
+NA,2025-11-24,Bowling Green,Bucknell,0,68.59593923751032,64.5178269962559,64.2,11.00285714285714,133.11376623376623,0.623,0.377,NA
+NA,2025-11-24,Fairleigh Dickinson,East Texas A&M,0,65.4614262699326,58.85233996383365,64.8,13.40285714285714,124.31376623376624,0.694,0.30600000000000005,NA
+NA,2025-11-24,Oregon St.,Massachusetts,0,70.5515491506938,63.86221708307246,63.4,13.502857142857142,134.41376623376624,0.697,0.30300000000000005,NA
+NA,2025-11-24,Rutgers,Tennessee,0,66.99715129026818,77.41661494349806,62.2,-2.8971428571428595,144.41376623376624,0.211,0.789,NA
+NA,2025-11-24,Saint Francis,Belmont,0,62.526279015102546,75.8874872186637,65.3,-5.69714285714286,138.41376623376624,0.152,0.848,NA
+NA,2025-11-24,Southern Illinois,UAB,0,73.92957702340243,72.7841892103638,65.5,8.202857142857141,146.71376623376625,0.535,0.465,NA
+NA,2025-11-24,Vermont,Liberty,0,68.90908697064877,68.80467926311749,60.9,7.20285714285714,137.71376623376625,0.503,0.497,NA
+NA,2025-11-24,Bethune-Cookman,Jacksonville,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-24,Baylor,Creighton,0,78.16805988309044,74.94570635067579,62.6,10.20285714285714,153.11376623376626,0.598,0.402,NA
+NA,2025-11-24,N.C. State,Seton Hall,0,78.51333788370722,68.10042835005905,61.6,17.10285714285714,146.61376623376626,0.788,0.21199999999999997,NA
+NA,2025-11-24,Buffalo,VMI,0,67.0152434275611,62.19852280620515,63.2,11.70285714285714,129.21376623376625,0.645,0.355,NA
+NA,2025-11-24,Iona,Green Bay,0,67.77107296489,64.84269326887623,63.6,9.90285714285714,132.61376623376623,0.589,0.411,NA
+NA,2025-11-24,UC Riverside,Grambling St.,0,66.02200720072007,60.991759033046165,62.9,11.90285714285714,127.01376623376623,0.651,0.349,NA
+NA,2025-11-24,Kansas,Notre Dame,0,74.6417575085465,72.87200872521973,61.7,8.80285714285714,147.51376623376623,0.554,0.4459999999999999,NA
+NA,2025-11-24,UTEP,William & Mary,0,67.04484597719355,69.9689202565727,65.1,4.302857142857141,137.01376623376623,0.411,0.589,NA
+NA,2025-11-24,Oakland,Lamar,0,72.44515222482437,61.46861400894189,62.7,17.60285714285714,133.91376623376624,0.801,0.19899999999999995,NA
+NA,2025-11-24,Iowa St.,St. John's,0,83.03251054990349,81.58125568386274,65.5,8.50285714285714,164.61376623376626,0.544,0.456,NA
+NA,2025-11-24,Kennesaw St.,Rice,0,70.89965598231558,66.51411025145069,64.4,11.30285714285714,137.41376623376624,0.632,0.368,NA
+NA,2025-11-24,UC San Diego,Temple,0,69.59819288334985,70.0155733504164,62.9,6.70285714285714,139.61376623376626,0.487,0.513,NA
+NA,2025-11-24,Boise St.,USC,0,76.59705592581861,77.11671030794763,63.9,6.6028571428571405,153.71376623376625,0.484,0.516,NA
+NA,2025-11-24,George Washington,Middle Tennessee,0,77.9643989508029,69.94936728296335,65.2,14.80285714285714,147.91376623376624,0.731,0.269,NA
+NA,2025-11-24,Evansville,Charleston,0,63.473688693036166,64.94007754073007,61.5,5.702857142857141,128.41376623376624,0.455,0.5449999999999999,NA
+NA,2025-11-24,Houston,Syracuse,0,79.53017434996295,68.1835918838033,61.6,18.002857142857142,147.71376623376625,0.809,0.19099999999999995,NA
+NA,2025-11-24,George Mason,Ohio,0,69.5244473653235,68.68931886844274,62.6,7.90285714285714,138.21376623376625,0.526,0.474,NA
+NA,2025-11-24,UMBC,Notre Dame (MD),0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-24,Holy Cross,Siena,0,62.22414196490532,61.489624268860915,60.6,7.802857142857141,123.71376623376624,0.523,0.477,NA
+NA,2025-11-24,Georgia Southern,Youngstown St.,0,72.42682203018289,66.68694420358337,65.9,12.60285714285714,139.11376623376626,0.671,0.32899999999999996,NA
+NA,2025-11-24,Appalachian St.,Elon,0,62.65672326030584,64.8570429734604,60.8,5.00285714285714,127.51376623376623,0.433,0.567,NA
+NA,2025-11-24,Louisville,Eastern Michigan,0,86.93126015862137,64.78250607514487,64.5,28.40285714285714,151.71376623376625,0.956,0.04400000000000004,NA
+NA,2025-11-24,FIU,James Madison,0,66.14838546902016,68.8653807647461,63.4,4.50285714285714,135.01376623376623,0.417,0.583,NA
+NA,2025-11-24,American,Marywood,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-24,Texas St.,Texas Lutheran,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-24,Northern Kentucky,Eastern Kentucky,0,66.00228361828047,66.21148261548579,63.8,6.90285714285714,132.21376623376625,0.494,0.506,NA
+NA,2025-11-24,Florida Gulf Coast,Oral Roberts,0,69.21151271263948,64.40225352112677,63.7,11.70285714285714,133.61376623376623,0.644,0.356,NA
+NA,2025-11-24,The Citadel,Bellarmine,0,62.904462731273725,63.009303502492514,62.8,7.002857142857141,125.91376623376624,0.497,0.503,NA
+NA,2025-11-24,Lindenwood,Kansas City,0,62.49474074797384,63.019025485792405,64.7,6.6028571428571405,125.51376623376623,0.484,0.516,NA
+NA,2025-11-24,Cincinnati,NJIT,0,79.09061713325197,56.52314910051428,64.5,28.70285714285714,135.61376623376626,0.959,0.04100000000000003,NA
+NA,2025-11-24,Central Connecticut,Sacred Heart,0,61.11046908315566,65.30329715061059,62.3,3.1028571428571405,126.41376623376624,0.374,0.626,NA
+NA,2025-11-24,Bradley,Princeton,0,68.71233786718015,63.9014283665861,62.5,11.70285714285714,132.61376623376623,0.644,0.356,NA
+NA,2025-11-24,Mississippi St.,New Orleans,0,80.1503166783955,67.76344955537074,64.8,19.002857142857145,147.91376623376624,0.83,0.17000000000000004,NA
+NA,2025-11-24,McNeese,Murray St.,0,73.92749930920144,72.88626692456481,64.2,8.10285714285714,146.81376623376624,0.532,0.468,NA
+NA,2025-11-24,Illinois,UT Rio Grande Valley,0,87.30193619767655,66.41183003608967,64.8,27.20285714285714,153.71376623376625,0.946,0.05400000000000005,NA
+NA,2025-11-24,Auburn,Oregon,0,80.35094453408098,72.76282169968525,63.5,14.40285714285714,153.11376623376626,0.72,0.28,NA
+NA,2025-11-24,Akron,Yale,0,76.33891488676613,74.6748513470001,63.7,8.702857142857141,151.01376623376623,0.551,0.4489999999999999,NA
+NA,2025-11-24,Arkansas St.,Jacksonville St.,0,70.61388494940643,65.59988128435981,64,11.90285714285714,136.21376623376625,0.65,0.35,NA
+NA,2025-11-24,Northern Arizona,Cal Poly,0,70.18232893823735,66.63143729552891,66.1,10.50285714285714,136.81376623376624,0.608,0.392,NA
+NA,2025-11-24,SMU,Radford,0,83.4560338823188,65.55773235144744,65.1,24.30285714285714,149.01376623376623,0.916,0.08399999999999996,NA
+NA,2025-11-24,Missouri St.,LIU,0,65.98749814622572,62.42626808754052,63,10.50285714285714,128.41376623376624,0.608,0.392,NA
+NA,2025-11-24,Florida Atlantic,Loyola Marymount,0,73.16424821794747,65.64951801581877,61.9,14.30285714285714,138.81376623376624,0.718,0.28200000000000003,NA
+NA,2025-11-24,UC Santa Barbara,Nobel,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-24,Abilene Christian,UTSA,0,64.03056876297926,67.48319747078696,63.5,3.8028571428571407,131.51376623376623,0.395,0.605,NA
+NA,2025-11-24,UC Davis,Louisiana,0,63.75549320244973,61.65827303131651,61.4,9.10285714285714,125.41376623376624,0.564,0.43600000000000005,NA
+NA,2025-11-24,Chaminade,Washington St.,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-24,Alabama,Gonzaga,0,87.39196262274312,82.42180361102312,66.4,11.90285714285714,169.81376623376624,0.649,0.351,NA
+NA,2025-11-24,Arizona,Denver,0,86.2609569091996,62.95280932456666,63,29.50285714285714,149.21376623376625,0.964,0.03600000000000003,NA
+NA,2025-11-24,Michigan,San Diego St.,0,79.35326954959935,76.8604966841669,63.9,9.50285714285714,156.21376623376625,0.576,0.424,NA
+NA,2025-11-24,Texas,Arizona St.,0,76.38621722574138,72.32754900802487,63.2,11.00285714285714,148.71376623376625,0.623,0.377,NA
+NA,2025-11-24,Hawaii,Hawai'i Pacific,0,NA,NA,NA,NA,NA,NA,NA,NA
+NA,2025-11-24,Maryland,UNLV,0,74.68478518026548,75.82898105350075,64.9,6.00285714285714,150.51376623376623,0.465,0.5349999999999999,NA

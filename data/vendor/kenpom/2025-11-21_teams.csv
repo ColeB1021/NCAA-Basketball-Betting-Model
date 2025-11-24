@@ -1,0 +1,366 @@
+team,adj_o,adj_d,adj_t,hca_pp100
+Duke,124.5,93.7,70.2,3.5
+Houston,119.3,89.4,66.6,3.5
+Gonzaga,122.4,92.4,72.9,3.5
+Purdue,128.1,99.8,67.2,3.5
+Arizona,121.9,94.5,72,3.5
+Florida,120.2,93.3,75.1,3.5
+Illinois,123.5,96.7,72.9,3.5
+Iowa St.,119.3,92.7,71.4,3.5
+Connecticut,123,96.9,68.6,3.5
+Louisville,125.9,100.2,74,3.5
+Kentucky,121.4,95.9,72.4,3.5
+Vanderbilt,124.6,99.8,72.3,3.5
+Tennessee,117.5,92.7,70.2,3.5
+Michigan,117.4,92.8,73.2,3.5
+Wisconsin,122.6,98.8,70,3.5
+St. John's,119.6,95.8,75.1,3.5
+BYU,123.5,99.8,70.5,3.5
+Alabama,122.4,99.1,75.7,3.5
+Texas Tech,121.7,98.6,68.9,3.5
+Michigan St.,116.7,94.2,69.3,3.5
+N.C. State,120.6,98.9,70.9,3.5
+Baylor,120.1,99.1,70.7,3.5
+Auburn,120.2,99.2,71,3.5
+Indiana,118.7,97.9,69.3,3.5
+Saint Mary's,117.6,97,66.8,3.5
+Clemson,119.5,98.9,66.9,3.5
+USC,118.1,97.7,73.7,3.5
+UCLA,116.1,95.8,67,3.5
+North Carolina,117.9,97.8,73.1,3.5
+Kansas,115.8,95.8,69.6,3.5
+Iowa,120.6,100.7,65.8,3.5
+Missouri,121.7,102.2,71.3,3.5
+Georgia,118.3,99.3,74.9,3.5
+Ohio St.,118.9,100,70.6,3.5
+Mississippi,118.5,99.6,67.9,3.5
+Utah St.,118.9,101,70.6,3.5
+San Diego St.,114.9,97.1,69.8,3.5
+Texas,115.2,97.4,70,3.5
+LSU,118.8,101.1,71.3,3.5
+Villanova,117.3,99.6,67.7,3.5
+Nebraska,118.8,101.1,72.9,3.5
+Virginia,119.1,101.5,68.2,3.5
+Cincinnati,108.6,91.2,74.1,3.5
+Arkansas,116.5,99.7,72,3.5
+Northwestern,116.2,99.4,68.3,3.5
+SMU,118,102,72.5,3.5
+Wake Forest,114.5,98.6,74.2,3.5
+Kansas St.,117.8,102.5,73.9,3.5
+Creighton,117.2,102,69.3,3.5
+Colorado St.,120.6,105.5,67.5,3.5
+Washington,116,101.1,69.6,3.5
+Miami FL,114.5,99.8,72.8,3.5
+George Washington,116.2,101.4,73.1,3.5
+Oklahoma St.,114.8,100.1,75.8,3.5
+Syracuse,114.9,100.4,70.8,3.5
+VCU,112.6,98.4,74.2,3.5
+Saint Louis,113.9,99.8,74.7,3.5
+Oregon,112.4,98.4,70.8,3.5
+Boise St.,112.7,98.8,69.2,3.5
+Virginia Tech,116.3,102.4,71.5,3.5
+West Virginia,111.2,97.4,66.2,3.5
+Mississippi St.,116,102.2,72.2,3.5
+Oklahoma,120.2,106.5,70,3.5
+Butler,115.2,101.7,72.9,3.5
+Dayton,112.7,99.3,69.3,3.5
+Maryland,113.2,99.9,70.4,3.5
+UCF,117.5,104.4,72,3.5
+Florida St.,113.5,101.1,73.6,3.5
+Marquette,112.4,99.9,73.6,3.5
+Georgetown,112.6,100.3,70.9,3.5
+Texas A&M,114.4,102,72.3,3.5
+Providence,117.1,104.8,74,3.5
+Santa Clara,115.2,103,70.8,3.5
+Notre Dame,113.9,101.9,68.1,3.5
+Memphis,112.4,100.7,73.3,3.5
+South Florida,116.4,105.4,74.9,3.5
+Pittsburgh,111.6,100.7,67,3.5
+Akron,115,104.2,73.6,3.5
+TCU,110,99.3,70.3,3.5
+Liberty,116.3,105.6,67.6,3.5
+Stanford,111.1,100.5,72.9,3.5
+Arizona St.,111.2,100.7,71.5,3.5
+California,113.7,103.2,71,3.5
+San Francisco,112.6,102.2,69.5,3.5
+George Mason,109.7,99.3,68.2,3.5
+High Point,116.2,106,71.6,3.5
+Yale,117.2,107.7,68.9,3.5
+South Carolina,112.6,103.2,69.3,3.5
+Seton Hall,107.8,98.3,66.9,3.5
+Colorado,115.4,106,71,3.5
+Penn St.,115.2,106,69,3.5
+Wichita St.,112.1,103.7,70,3.5
+Minnesota,109.8,101.7,66.8,3.5
+Georgia Tech,104.4,96.5,72.6,3.5
+Rutgers,110.3,102.5,69.8,3.5
+Northern Iowa,108.4,100.6,66.5,3.5
+McNeese,111.4,103.7,69.6,3.5
+UNLV,114.8,107.4,74.3,3.5
+Grand Canyon,110.9,103.5,71.8,3.5
+Hawaii,106.3,99.3,72.2,3.5
+Rhode Island,111.8,105,69.8,3.5
+New Mexico,106.8,100.2,71.4,3.5
+Xavier,109.7,103.2,72.6,3.5
+Boston College,106.2,99.7,68.6,3.5
+North Texas,105.7,99.3,67.6,3.5
+Richmond,111.8,105.4,69.3,3.5
+Loyola Marymount,107.9,101.6,68.1,3.5
+UAB,111.1,104.8,74.5,3.5
+Tulsa,112.8,107,70.1,3.5
+Belmont,107.8,101.9,74.1,3.5
+Murray St.,113.1,107.3,73.8,3.5
+Troy,110.8,105,70.8,3.5
+DePaul,107.4,101.9,71.6,3.5
+Duquesne,109.6,104.4,72.4,3.5
+UNC Wilmington,112.3,107.3,67.5,3.5
+Nevada,111.1,106.3,68.9,3.5
+St. Bonaventure,110.9,106.2,67.8,3.5
+Florida Atlantic,112.6,108,70.4,3.5
+Winthrop,111.6,107.2,73.8,3.5
+Seattle,107.8,103.6,70.8,3.5
+Utah,111.4,107.6,71.9,3.5
+Davidson,109.6,105.8,69.5,3.5
+Temple,112.1,108.6,70.3,3.5
+Kent St.,113.4,110,72.9,3.5
+Utah Valley,109,105.9,71.4,3.5
+UC Santa Barbara,112.9,110.2,68.8,3.5
+Miami OH,109.7,107,71.6,3.5
+UC San Diego,108.6,106,70.4,3.5
+New Mexico St.,107.9,105.4,68.3,3.5
+Southern Illinois,109.4,107.5,73.3,3.5
+Illinois St.,109.6,107.7,68.4,3.5
+UC Irvine,103.2,101.5,72.2,3.5
+Wyoming,106.4,104.7,71.3,3.5
+Bradley,106.7,105.2,69.1,3.5
+Towson,105.3,103.8,66,3.5
+Oregon St.,110.8,109.4,67.3,3.5
+Drake,106.5,105.4,68.5,3.5
+Bowling Green,105.6,104.5,73.2,3.5
+Montana,111.2,110.2,71.5,3.5
+Stephen F. Austin,107.1,106.4,69.4,3.5
+Illinois Chicago,106.6,106,71,3.5
+Cal Baptist,106.2,105.6,69.7,3.5
+East Tennessee St.,107,106.6,70,3.5
+Western Kentucky,107.7,107.3,73.7,3.5
+Marshall,107.9,107.7,73.7,3.5
+Florida Gulf Coast,109.5,109.3,69.8,3.5
+Hofstra,105.8,105.9,70.2,3.5
+Kennesaw St.,109.6,109.7,74.7,3.5
+UT Arlington,105.2,105.7,70.8,3.5
+Middle Tennessee,105.4,106,72.2,3.5
+Washington St.,110.6,111.2,70.4,3.5
+Tulane,110.8,111.7,68.5,3.5
+Wright St.,106,106.9,68.7,3.5
+Toledo,112.9,113.8,70.5,3.5
+Portland St.,106.7,107.7,73,3.5
+Saint Joseph's,105.3,106.4,72.1,3.5
+Sam Houston St.,108.2,109.3,71.2,3.5
+South Dakota St.,107.4,108.5,70.4,3.5
+Youngstown St.,108,109.2,71.8,3.5
+Arkansas St.,107.7,109,73.8,3.5
+Iona,107.6,108.9,74.7,3.5
+Harvard,107.1,108.4,67.6,3.5
+Oakland,109.8,111.2,70,3.5
+St. Thomas,108,109.4,70.1,3.5
+Colgate,107.9,109.4,68.9,3.5
+Southern,104.9,106.5,73.7,3.5
+Marist,97.8,99.5,67.6,3.5
+North Dakota St.,107.2,108.9,70.5,3.5
+Siena,105.4,107.1,68.6,3.5
+Navy,104.9,106.7,70.8,3.5
+William & Mary,107.5,109.6,75.7,3.5
+Cornell,109.3,111.5,75,3.5
+Northern Colorado,107.6,109.9,72.3,3.5
+Jacksonville St.,104.2,106.4,69.1,3.5
+Charleston,110.3,112.5,69.1,3.5
+Loyola Chicago,109,111.3,68.3,3.5
+Vermont,109.3,111.6,68.9,3.5
+San Jose St.,108,110.4,68.1,3.5
+Charlotte,109.4,111.8,65.4,3.5
+Queens,110.6,113.2,71,3.5
+Cal Poly,104.3,106.9,77.7,3.5
+Furman,105,107.6,69.5,3.5
+South Alabama,104.6,107.2,67.1,3.5
+Fresno St.,105.7,108.3,71.5,3.5
+UT Rio Grande Valley,106.8,109.6,73.7,3.5
+Indiana St.,103.1,105.9,74.1,3.5
+Chattanooga,110.3,113.1,69.5,3.5
+Massachusetts,104,106.8,75.3,3.5
+SIUE,100.9,103.7,68.3,3.5
+Bethune Cookman,107.9,110.8,70.2,3.5
+James Madison,110.5,113.5,69,3.5
+Pacific,106.6,109.6,69.7,3.5
+Incarnate Word,108,111,69,3.5
+Tarleton St.,105.9,109.1,71,3.5
+San Diego,106.6,109.8,71.8,3.5
+New Orleans,105.9,109.2,72,3.5
+CSUN,106.2,109.6,75.2,3.5
+Louisiana Tech,99,102.4,67.7,3.5
+Austin Peay,100,103.4,72,3.5
+Ohio,106.7,110.3,71.7,3.5
+UC Davis,101.1,104.8,70.7,3.5
+Columbia,103.5,107.2,69.3,3.5
+East Carolina,103.5,107.2,71.7,3.5
+UTEP,101.1,105,69.9,3.5
+Campbell,106.7,110.6,72.1,3.5
+Eastern Washington,107.9,111.8,71.8,3.5
+Texas St.,102,105.9,68.1,3.5
+Lamar,103.5,107.6,69,3.5
+Milwaukee,108.2,112.3,72.5,3.5
+FIU,104.5,108.7,73.2,3.5
+Montana St.,105.2,109.3,68.4,3.5
+Monmouth,103.7,107.9,70.6,3.5
+Pepperdine,105.3,109.6,70.7,3.5
+Georgia Southern,108.5,112.9,74.7,3.5
+Northeastern,103,107.7,69.6,3.5
+UTSA,106.5,111.2,71.9,3.5
+Appalachian St.,103.5,108.4,66.4,3.5
+Robert Morris,104.3,109.2,70.7,3.5
+Western Carolina,103.3,108.3,72.2,3.5
+Delaware,107.4,112.4,70.1,3.5
+Idaho,107.3,112.3,69.3,3.5
+Valparaiso,104.4,109.5,68.8,3.5
+Nebraska Omaha,108,113.2,71,3.5
+Wofford,106.2,111.5,69.9,3.5
+Missouri St.,101.2,106.4,69.8,3.5
+Tennessee Martin,102.1,107.4,72.1,3.5
+Samford,107.1,112.3,68.9,3.5
+Princeton,101.8,107.1,70.7,3.5
+La Salle,105,110.6,67,3.5
+Stony Brook,106.9,112.6,69.3,3.5
+Mercer,104.7,110.4,72.9,3.5
+Idaho St.,104.4,110.1,65.3,3.5
+Weber St.,104.9,110.7,71.6,3.5
+Eastern Kentucky,105.1,111,72.9,3.5
+Northern Kentucky,103.6,109.5,70.1,3.5
+Rice,105.6,111.5,69.1,3.5
+Abilene Christian,99.3,105.3,70,3.5
+Longwood,104.9,110.9,71.9,3.5
+Quinnipiac,101.8,107.8,73.4,3.5
+Eastern Michigan,102.2,108.3,70.2,3.5
+Buffalo,107.4,113.5,70.2,3.5
+Mount St. Mary's,102,108.2,69.4,3.5
+UNC Asheville,105.8,112.1,69.3,3.5
+Fordham,103.6,110,66.8,3.5
+Tennessee St.,103.2,109.6,74.2,3.5
+Drexel,102.3,108.7,68.2,3.5
+Little Rock,103.7,110.2,68,3.5
+Coastal Carolina,103.3,109.8,69.1,3.5
+Southeastern Louisiana,99.3,106.3,69.5,3.5
+Texas A&M Corpus Chris,100.7,107.7,70.3,3.5
+Southern Miss,104.8,111.8,70.2,3.5
+North Alabama,105,112,69.5,3.5
+Old Dominion,105,112.1,69.7,3.5
+Norfolk St.,99.6,106.7,67.6,3.5
+Purdue Fort Wayne,104.5,111.8,71.7,3.5
+Lipscomb,103.1,110.4,69.8,3.5
+Hampton,101.9,109.2,68.6,3.5
+Southeast Missouri,102.2,109.5,73.6,3.5
+Merrimack,103.2,110.7,68.8,3.5
+Long Beach St.,102.1,109.6,69.4,3.5
+Radford,104.3,111.8,72.4,3.5
+Elon,107.9,115.6,70.2,3.5
+Cal St. Bakersfield,102.2,109.8,70.2,3.5
+Jacksonville,100.9,108.7,68.7,3.5
+Penn,106,113.8,73.7,3.5
+Utah Tech,101.7,109.7,68.4,3.5
+Ball St.,103.4,111.5,69.4,3.5
+Lehigh,100.3,108.5,71,3.5
+Nicholls,100.1,108.4,69.8,3.5
+Boston University,105.5,113.9,65.6,3.5
+Northern Arizona,103.3,111.9,70.1,3.5
+Sacramento St.,101.9,110.6,72.1,3.5
+Fairfield,101.4,110.1,71.2,3.5
+LIU,99.7,108.5,72.9,3.5
+Western Michigan,102.3,111.1,72.5,3.5
+Alabama St.,100.8,109.7,71.3,3.5
+Brown,100.7,109.7,67.7,3.5
+Louisiana,102.3,111.5,66.9,3.5
+South Dakota,104.5,113.9,74.1,3.5
+Evansville,101.8,111.2,69.4,3.5
+American,102,111.5,70.1,3.5
+UNC Greensboro,105.3,114.8,69.6,3.5
+Presbyterian,100.7,110.2,64.5,3.5
+Cleveland St.,107.4,117,73.2,3.5
+Bucknell,100.6,110.3,69.9,3.5
+Grambling St.,99.7,109.5,70.4,3.5
+Houston Christian,99.6,109.4,68.9,3.5
+Manhattan,107,116.9,70.5,3.5
+Sacred Heart,104.3,114.2,71.2,3.5
+Morehead St.,101.2,111.4,69.6,3.5
+UC Riverside,100.2,110.4,71.4,3.5
+Loyola MD,102.2,112.6,69.7,3.5
+UMBC,103.1,113.5,70.9,3.5
+Portland,101.4,111.9,71.9,3.5
+VMI,100.5,111.4,71.5,3.5
+Central Connecticut,96.4,107.4,69.1,3.5
+Dartmouth,101.6,112.6,73.8,3.5
+Northern Illinois,103.2,114.3,71.1,3.5
+Albany,100.1,111.2,70.4,3.5
+Georgia St.,99.2,110.4,70,3.5
+Maine,95.9,107.1,67.3,3.5
+Jackson St.,100.4,111.7,72.3,3.5
+Saint Peter's,100.8,112.1,67.3,3.5
+Denver,104.6,116.1,69.5,3.5
+Oral Roberts,103.2,114.8,72.4,3.5
+Central Michigan,102,113.7,69.3,3.5
+West Georgia,102.3,114,70.5,3.5
+Northwestern St.,103.9,115.6,67.3,3.5
+Charleston Southern,102,113.8,72.8,3.5
+North Dakota,102.3,114.2,70.3,3.5
+Bellarmine,107.3,119.1,70.6,3.5
+Mercyhurst,98.7,110.7,67.5,3.5
+Green Bay,101.5,113.6,68.2,3.5
+Southern Indiana,99.5,111.7,73.7,3.5
+Eastern Illinois,97,109.3,68.6,3.5
+Alabama A&M,98.3,110.7,68.7,3.5
+Niagara,99.4,112.3,66.9,3.5
+Bryant,98.3,111.2,69.7,3.5
+Texas Southern,100.8,113.7,72.4,3.5
+Tennessee Tech,98.2,111.2,71.2,3.5
+Howard,100.1,113.1,69.4,3.5
+USC Upstate,100.9,113.9,72.2,3.5
+Southern Utah,101.8,115,72.5,3.5
+Detroit Mercy,99.5,112.7,73,3.5
+North Carolina A&T,98.9,112.1,72.9,3.5
+Le Moyne,101.4,114.9,70,3.5
+Lindenwood,96.4,110,73.3,3.5
+Air Force,98.2,112,66.7,3.5
+Prairie View A&M,97.9,111.7,74,3.5
+IU Indy,104.5,118.4,78,3.5
+Stonehill,96.2,110.4,69.7,3.5
+UMass Lowell,104.7,119,71.6,3.5
+Wagner,96.7,111.1,67.7,3.5
+Cal St. Fullerton,97.2,111.6,75,3.5
+Rider,99.4,113.9,69.6,3.5
+Kansas City,99.4,113.9,71.2,3.5
+Lafayette,100.9,115.4,69.8,3.5
+East Texas A&M,97.2,111.9,71.3,3.5
+Western Illinois,100.9,115.6,66,3.5
+North Florida,102.8,117.6,73.5,3.5
+Binghamton,99.8,114.8,69.1,3.5
+Gardner Webb,99.7,115,74,3.5
+Alcorn St.,100.2,115.5,71.2,3.5
+Holy Cross,99.8,115.2,68.2,3.5
+Maryland Eastern Shore,92.8,108.9,66.1,3.5
+NJIT,93.7,110.3,70.8,3.5
+North Carolina Central,99.8,116.6,68.8,3.5
+Central Arkansas,97.7,114.5,71,3.5
+Stetson,96.3,113.2,71.7,3.5
+The Citadel,102.5,119.9,69.9,3.5
+Canisius,97.3,115.1,67.6,3.5
+Army,97.2,115.1,70.7,3.5
+New Hampshire,96.7,114.6,70.6,3.5
+Florida A&M,95.5,113.5,72.4,3.5
+South Carolina St.,94,112.6,73.3,3.5
+Fairleigh Dickinson,100.1,118.7,73.6,3.5
+Louisiana Monroe,97.4,116.3,72.2,3.5
+Saint Francis,95.5,114.3,72,3.5
+Chicago St.,97.8,116.7,69.6,3.5
+New Haven,92.7,111.9,67.5,3.5
+Morgan St.,98.6,117.9,71.9,3.5
+Delaware St.,94,114.6,69.5,3.5
+Arkansas Pine Bluff,95.9,118.7,74.3,3.5
+Coppin St.,90.9,115.8,70.5,3.5
+Mississippi Valley St.,89.9,121.6,68,3.5

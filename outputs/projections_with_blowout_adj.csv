@@ -1,0 +1,35 @@
+away,home,spread_original,spread_adjusted,blowout_adjusted,total,home_win_prob,efficiency_gap
+Stonehill,Iowa St.,31.7,63.4,TRUE,151.9,0.998,38.3
+Southern Utah,Gonzaga,32.2,64.4,TRUE,161.4,0.998,34.89999999999999
+Florida A&M,Georgia,30.2,60.4,TRUE,157.8,0.997,34.60000000000001
+Prairie View A&M,Missouri,28.7,57.4,TRUE,158.3,0.995,33.400000000000006
+SIUE,Wisconsin,20.9,41.8,TRUE,152.7,0.971,28.5
+Canisius,High Point,20.1,40.2,TRUE,148.1,0.966,26.400000000000006
+North Alabama,Clemson,21.7,43.4,TRUE,153.9,0.976,26.299999999999997
+Rice,Tennessee,21.6,43.2,TRUE,153.6,0.975,25.89999999999999
+Georgia St.,Arizona St.,18.6,37.2,TRUE,148.2,0.955,24.200000000000003
+Lafayette,West Virginia,21.8,43.6,TRUE,143.8,0.976,23.10000000000001
+Bucknell,Pittsburgh,13.3,26.6,TRUE,146.3,0.887,22.200000000000017
+Oregon St.,Oregon,6.9,6.9,FALSE,152.3,0.735,17.599999999999994
+Alabama St.,Colorado,13.2,13.2,FALSE,152.8,0.885,17.299999999999997
+Oakland,UCF,13.6,13.6,FALSE,159.2,0.892,15.699999999999989
+Lamar,Louisiana Monroe,-2.6,-2.6,FALSE,137.6,0.407,13.099999999999994
+Tulsa,Kansas St.,6.2,6.2,FALSE,160.8,0.713,12.200000000000003
+VCU,N.C. State,9.1,9.1,FALSE,170.1,0.796,5.900000000000006
+Southern Illinois,North Dakota St.,1.6,1.6,FALSE,148.2,0.558,5.700000000000003
+West Georgia,Tennessee Tech,-1.6,-1.6,FALSE,134.4,0.442,1.5
+Drake,Charleston,8.3,8.3,FALSE,143.7,0.775,1.3999999999999915
+Loyola Marymount,UC Santa Barbara,9.2,9.2,FALSE,148,0.799,1
+Niagara,Le Moyne,4.8,4.8,FALSE,128.4,0.669,0.09999999999999432
+Colgate,Siena,-0.2,-0.2,FALSE,141.6,0.493,1.4210854715202004e-14
+Carolina University,Liberty,NA,NA,NA,NA,NA,NA
+Coastal Georgia,Florida Atlantic,NA,NA,NA,NA,NA,NA
+Saint Joseph's,Pennsylvania,NA,NA,NA,NA,NA,NA
+Southwestern Adventist,UT Rio Grande Valley,NA,NA,NA,NA,NA,NA
+Rhodes,UAB,NA,NA,NA,NA,NA,NA
+Peru State,South Dakota St.,NA,NA,NA,NA,NA,NA
+Angelo State,Tarleton St.,NA,NA,NA,NA,NA,NA
+Coe,Western Illinois,NA,NA,NA,NA,NA,NA
+Bethesda University,San Jose St.,NA,NA,NA,NA,NA,NA
+Cal State Bakersfield,Portland St.,NA,NA,NA,NA,NA,NA
+Eastern Oregon,Eastern Washington,NA,NA,NA,NA,NA,NA
